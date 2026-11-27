@@ -124,7 +124,11 @@ function buildLibrary() {
     const subtitle = el('span', 'essay-en', essay.titleEn);
     subtitle.lang = 'en';
     title.append(titleLine, subtitle);
-    row.append(label, title, el('span', 'essay-duration', clock(essay.audio.duration)));
+    const tools = el('div', 'essay-tools');
+    const map = link('思维导图', 'essay-map-link', `#read/${essay.id}/map`);
+    map.setAttribute('aria-label', `思维导图 · #${essay.id} ${essay.title}`);
+    tools.append(map, el('span', 'essay-duration', clock(essay.audio.duration)));
+    row.append(label, title, tools);
     return row;
   });
   byId('essay-list').replaceChildren(...rows);

@@ -58,6 +58,9 @@ input[type="checkbox"] { accent-color: var(--accent); width: 17px; height: 17px;
 .essay-id { font-size: .8rem; font-weight: 700; color: var(--accent); margin-inline-end: 7px; font-variant-numeric: tabular-nums; }
 .essay-en, .essay-duration { color: var(--muted); font-size: .875rem; }
 .essay-duration { font-variant-numeric: tabular-nums; }
+.essay-tools { display: grid; gap: 2px; justify-items: center; }
+.essay-map-link { display: inline-flex; min-height: 44px; align-items: center; padding: 5px 10px; border: 1px solid #b9cec0; border-radius: 9px; background: #edf6ed; color: var(--deep); text-decoration: none; font-size: .875rem; font-weight: 680; white-space: nowrap; }
+.essay-map-link:hover { background: #dbeee0; border-color: #629578; }
 .empty, .panel { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 24px; }
 
 .queue { position: sticky; top: 20px; margin-top: 9px; border: 1px solid #cddbcf; border-radius: var(--radius); padding: 20px; background: #ecf3ec; }
