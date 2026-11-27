@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f5f0">
+  <title>PTE 作文听读</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="topbar shell">
+      <a class="brand" href="#library">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>PTE 作文听读</span>
+      </a>
+      <nav aria-label="页面">
+        <a id="library-tab" href="#library" aria-current="page">篇目</a>
+        <a id="review-tab" href="#review">快速复习</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell workspace">
+    <div class="content">
+      <section id="library-view" aria-labelledby="library-title">
+        <div class="intro">
+          <h1 id="library-title">作文听读</h1>
+          <p>先听全文一遍，再回想每段的论点、例子和关键句。</p>
+        </div>
+        <div class="library-head">
+          <h2>练习篇目 <span id="essay-count"></span></h2>
+          <button class="text-button" id="select-action" type="button" hidden>全选</button>
+        </div>
+        <ul id="essay-list" class="essay-list" aria-label="作文列表"></ul>
+        <p class="empty" id="loading" role="status">正在读取篇目…</p>
+      </section>
+
+      <section id="reader-view" hidden></section>
+      <section id="review-view" aria-labelledby="review-title" hidden>
+        <a class="back-link" href="#library">‹ 返回篇目</a>
+        <div class="intro">
+          <h1 id="review-title">快速复习</h1>
+          <p id="review-intro">听问题，停一下回想，再听原段核对。</p>
+        </div>
+        <div id="review-content"></div>
+      </section>
+    </div>
+
+    <aside id="queue" class="queue" aria-label="播放设置" hidden>
+      <div class="queue-heading">
+        <h2>本组播放</h2>
+        <span id="selected-count"></span>
+      </div>
+      <p id="queue-summary" class="hint"></p>
+      <div class="queue-options">
+        <label>全文语速
+          <select id="speed">
+            <option value="0.75">0.75×</option>
+            <option value="0.9">0.9×</option>
+            <option value="1">1×</option>
+            <option value="1.1">1.1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+          </select>
+        </label>
+        <label>单篇重复
+          <select id="repeats">
+            <option value="1">1 遍</option>
+            <option value="2">2 遍</option>
+            <option value="3">3 遍</option>
+            <option value="5">5 遍</option>
+          </select>
+        </label>
+      </div>
+      <label class="check-row"><input type="checkbox" id="loop">整组循环</label>
+      <div class="queue-actions">
+        <button class="primary" id="start-full" type="button">播放全文</button>
+        <button class="secondary" id="start-review" type="button">复习所选</button>
+      </div>
+      <button class="resume-button" id="resume" type="button" hidden></button>
+      <button class="resume-button" id="due" type="button" hidden></button>
+    </aside>
+  </main>
+
+  <div class="dock" id="dock" hidden>
+    <div class="shell dock-inner">
+      <div class="now-track">
+        <span id="now-title"></span>
+        <span id="now-detail"></span>
+      </div>
+      <div class="scrubber">
+        <output id="elapsed" for="seek">0:00</output>
+        <input id="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="播放进度">
+        <output id="total" for="seek">0:00</output>
+      </div>
+      <div class="transport">
+        <button id="play-toggle" class="play-toggle" type="button" aria-label="播放" title="播放"><span aria-hidden="true">▶</span></button>
+        <button id="next" class="next" type="button" aria-label="下一项" title="下一项"><span aria-hidden="true">⏭</span></button>
+      </div>
+      <p id="play-error" class="play-error" role="status"></p>
+    </div>
+  </div>
+  <audio id="audio" playsinline preload="metadata"></audio>
+  <noscript>请开启 JavaScript 后使用播放器。</noscript>
+</body>
+</html>

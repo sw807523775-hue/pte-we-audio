@@ -1,0 +1,2330 @@
+{
+  "revision": 29801,
+  "essays": [
+    {
+      "id": 17,
+      "title": "正式笔试",
+      "titleEn": "Formal Written Examinations",
+      "source": "https://ccnw5gkilcqf.feishu.cn/docx/Ps4edKLUYoaA3UxR3xZcDSginqg#doxcnTIf97YD7YFhLEkgJciyWvf",
+      "prompt": "Many education systems assess students' learning using formal written examinations. Those kinds of exams are a valid method. To what extent do you agree or disagree? Give examples with your own experience.",
+      "promptZh": "标签：是否同意类、教育与学习｜FairnessKnowledge\n许多教育体系会通过正规的书面考试来评估学生的学习情况。这类考试是一种有效的方法。在多大程度上你同意或不同意这一观点？请结合自身经历举例说明。",
+      "paragraphs": [
+        {
+          "label": "开头",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In recent years, there has been growing discussion about "
+            },
+            {
+              "bold": true,
+              "text": "how education systems assess students' learning"
+            },
+            {
+              "bold": false,
+              "text": ". Some people claim that "
+            },
+            {
+              "bold": true,
+              "text": "written exams are an effective way to evaluate students' performance"
+            },
+            {
+              "bold": false,
+              "text": ". I generally "
+            },
+            {
+              "bold": true,
+              "text": "agree"
+            },
+            {
+              "bold": false,
+              "text": " with this view for the following reasons."
+            }
+          ],
+          "index": 1,
+          "text": "In recent years, there has been growing discussion about how education systems assess students' learning. Some people claim that written exams are an effective way to evaluate students' performance. I generally agree with this view for the following reasons.",
+          "audio": {
+            "src": "audio/17-p1-51fd68c704de.mp3",
+            "duration": 15.36
+          }
+        },
+        {
+          "label": "让步",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Admittedly, proponents of the view that "
+            },
+            {
+              "bold": true,
+              "text": "written exams have limitations"
+            },
+            {
+              "bold": false,
+              "text": " raise valid points. In fact, "
+            },
+            {
+              "bold": true,
+              "text": "written exams "
+            },
+            {
+              "bold": true,
+              "text": "may not be suitable for"
+            },
+            {
+              "bold": true,
+              "text": " assessing "
+            },
+            {
+              "bold": true,
+              "text": "creative subjects"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "a written test may not show how well a student can play music or create art"
+            },
+            {
+              "bold": false,
+              "text": ". Thus, it is understandable why some people argue that "
+            },
+            {
+              "bold": true,
+              "text": "written exams cannot assess every skill"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 2,
+          "text": "Admittedly, proponents of the view that written exams have limitations raise valid points. In fact, written exams may not be suitable for assessing creative subjects. For instance, a written test may not show how well a student can play music or create art. Thus, it is understandable why some people argue that written exams cannot assess every skill.",
+          "audio": {
+            "src": "audio/17-p2-0c035a591a64.mp3",
+            "duration": 22.752
+          },
+          "review": {
+            "question": "笔试为什么不适合评估某些科目？想一个原文里的例子。",
+            "points": [
+              {
+                "logic": "创意科目重实际表现 → 纸笔难以检验 → 看不出学生能否演奏或创作",
+                "key": "In fact, written exams may not be suitable for assessing creative subjects."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/17-p2-review10-308b46ea63b5.mp3",
+                "duration": 40.936,
+                "answerAt": 18.184
+              },
+              "20": {
+                "src": "audio/17-p2-review20-6d291ad5cb32.mp3",
+                "duration": 50.936,
+                "answerAt": 28.184
+              }
+            }
+          }
+        },
+        {
+          "label": "主论证",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Nevertheless, these arguments are largely outweighed by the fact that "
+            },
+            {
+              "bold": true,
+              "text": "written exams are valuable in education"
+            },
+            {
+              "bold": false,
+              "text": ". To begin with, "
+            },
+            {
+              "bold": true,
+              "text": "written exams can help schools assess students fairly"
+            },
+            {
+              "bold": false,
+              "text": ". This is because "
+            },
+            {
+              "bold": true,
+              "text": "teachers can use the same questions and "
+            },
+            {
+              "bold": true,
+              "text": "scoring standards"
+            },
+            {
+              "bold": true,
+              "text": " for all students"
+            },
+            {
+              "bold": false,
+              "text": ". For example, "
+            },
+            {
+              "bold": true,
+              "text": "in high school, my classmates and I took the same math exam and were"
+            },
+            {
+              "bold": true,
+              "text": " marked "
+            },
+            {
+              "bold": true,
+              "text": "using the same standards"
+            },
+            {
+              "bold": false,
+              "text": ". Moreover, "
+            },
+            {
+              "bold": true,
+              "text": "written exams can help students "
+            },
+            {
+              "bold": true,
+              "text": "identify learning gaps"
+            },
+            {
+              "bold": false,
+              "text": ". More specifically, "
+            },
+            {
+              "bold": true,
+              "text": "students can use their test results to find their "
+            },
+            {
+              "bold": true,
+              "text": "weak areas"
+            },
+            {
+              "bold": true,
+              "text": " and improve them"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "after"
+            },
+            {
+              "bold": true,
+              "text": " receiving a low grammar score"
+            },
+            {
+              "bold": true,
+              "text": " in an English test, I recognised my "
+            },
+            {
+              "bold": true,
+              "text": "weakness"
+            },
+            {
+              "bold": true,
+              "text": " and worked on it"
+            },
+            {
+              "bold": false,
+              "text": ". Therefore, "
+            },
+            {
+              "bold": true,
+              "text": "written exams can support "
+            },
+            {
+              "bold": true,
+              "text": "fair assessment"
+            },
+            {
+              "bold": true,
+              "text": " and help students improve their learning"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 3,
+          "text": "Nevertheless, these arguments are largely outweighed by the fact that written exams are valuable in education. To begin with, written exams can help schools assess students fairly. This is because teachers can use the same questions and scoring standards for all students. For example, in high school, my classmates and I took the same math exam and were marked using the same standards. Moreover, written exams can help students identify learning gaps. More specifically, students can use their test results to find their weak areas and improve them. For instance, after receiving a low grammar score in an English test, I recognised my weakness and worked on it. Therefore, written exams can support fair assessment and help students improve their learning.",
+          "audio": {
+            "src": "audio/17-p3-c832c14410b0.mp3",
+            "duration": 46.8
+          },
+          "review": {
+            "question": "笔试在教育中有哪两个好处？分别想起数学和英语考试的例子。",
+            "points": [
+              {
+                "logic": "公平评估 → 用相同题目和评分标准 → 高中数学考试同卷同标准",
+                "key": "This is because teachers can use the same questions and scoring standards for all students."
+              },
+              {
+                "logic": "发现学习差距 → 依据成绩找出薄弱项 → 英语语法得分低后针对性练习",
+                "key": "Moreover, written exams can help students identify learning gaps."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/17-p3-review10-76baf271639e.mp3",
+                "duration": 66.352,
+                "answerAt": 19.552
+              },
+              "20": {
+                "src": "audio/17-p3-review20-ec9c1b2fdd34.mp3",
+                "duration": 76.352,
+                "answerAt": 29.552
+              }
+            }
+          }
+        },
+        {
+          "label": "结论",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In conclusion, while "
+            },
+            {
+              "bold": true,
+              "text": "written exams may have limitations in some subjects"
+            },
+            {
+              "bold": false,
+              "text": ", I remain convinced that "
+            },
+            {
+              "bold": true,
+              "text": "they are a valid method of assessing students' learning"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 4,
+          "text": "In conclusion, while written exams may have limitations in some subjects, I remain convinced that they are a valid method of assessing students' learning.",
+          "audio": {
+            "src": "audio/17-p4-4a1c88679657.mp3",
+            "duration": 8.736
+          }
+        }
+      ],
+      "notes": [
+        "Scoring standards评分标准  creative subjects 创意类学科  mark 批改   identify learning gaps  认识到学习差距   weak areas  薄弱项",
+        "Receiving a low grammar score 收到一个低的语法成绩   worked on it 处理它  fair assessment 公平评估（assessment 指“评估”这件事或这个过程，是不可数名词，所以不用加 s）"
+      ],
+      "outline": [
+        {
+          "label": "立场",
+          "lines": [
+            "同意：正规笔试是评估学习的有效方法。"
+          ]
+        },
+        {
+          "label": "让步",
+          "lines": [
+            "创意能力要看实际表现 → 演奏或作画，卷面看不出来。"
+          ]
+        },
+        {
+          "label": "主论证",
+          "lines": [
+            "同题同标 → 公平评估 → 高中数学同卷。",
+            "成绩暴露薄弱项 → 对症复习 → 英语语法低分。"
+          ]
+        },
+        {
+          "label": "扣题",
+          "lines": [
+            "部分技能难评，笔试仍然有效。"
+          ]
+        }
+      ],
+      "audio": {
+        "src": "audio/17-full-db2621929b1b.mp3",
+        "duration": 95.298
+      }
+    },
+    {
+      "id": 43,
+      "title": "法律责任",
+      "titleEn": "Legal Responsibility",
+      "source": "https://ccnw5gkilcqf.feishu.cn/docx/Ps4edKLUYoaA3UxR3xZcDSginqg#doxcn1cbgSVfJdQamhpiomO7ZFc",
+      "prompt": "Should parents be held legally responsible for the actions of their children? Support your opinion from your study, observations or experiences.",
+      "promptZh": "⽗⺟是否应该为⼦⼥的⾏为承担法律责任？请结合你的所学、所⻅或亲身经历来⽀撑你的观点。",
+      "paragraphs": [
+        {
+          "label": "开头",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In recent years, there has been growing discussion about "
+            },
+            {
+              "bold": true,
+              "text": "parents' legal responsibility for their children's actions"
+            },
+            {
+              "bold": false,
+              "text": ". Some people claim that "
+            },
+            {
+              "bold": true,
+              "text": "parents should "
+            },
+            {
+              "bold": true,
+              "text": "bear legal responsibility"
+            },
+            {
+              "bold": true,
+              "text": " for their children's actions"
+            },
+            {
+              "bold": false,
+              "text": ". I generally agree with this view for the following reasons."
+            }
+          ],
+          "index": 1,
+          "text": "In recent years, there has been growing discussion about parents' legal responsibility for their children's actions. Some people claim that parents should bear legal responsibility for their children's actions. I generally agree with this view for the following reasons.",
+          "audio": {
+            "src": "audio/43-p1-623f4fa8ef8f.mp3",
+            "duration": 15.6
+          }
+        },
+        {
+          "label": "让步",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Admittedly, proponents of the view that "
+            },
+            {
+              "bold": true,
+              "text": "children should take responsibility for their own actions"
+            },
+            {
+              "bold": false,
+              "text": " raise valid points. In fact, "
+            },
+            {
+              "bold": true,
+              "text": "as children "
+            },
+            {
+              "bold": true,
+              "text": "grow older"
+            },
+            {
+              "bold": true,
+              "text": ", they should learn to "
+            },
+            {
+              "bold": true,
+              "text": "face the consequences of their choices"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "a teenager who breaks traffic rules may need to "
+            },
+            {
+              "bold": true,
+              "text": "pay a fine"
+            },
+            {
+              "bold": false,
+              "text": ". Thus, it is understandable why some people argue that "
+            },
+            {
+              "bold": true,
+              "text": "children should "
+            },
+            {
+              "bold": true,
+              "text": "be held responsible for"
+            },
+            {
+              "bold": true,
+              "text": " their actions"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 2,
+          "text": "Admittedly, proponents of the view that children should take responsibility for their own actions raise valid points. In fact, as children grow older, they should learn to face the consequences of their choices. For instance, a teenager who breaks traffic rules may need to pay a fine. Thus, it is understandable why some people argue that children should be held responsible for their actions.",
+          "audio": {
+            "src": "audio/43-p2-2a99db973cae.mp3",
+            "duration": 23.64
+          },
+          "review": {
+            "question": "为什么有人主张孩子自己承担责任？原文举了什么例子？",
+            "points": [
+              {
+                "logic": "孩子逐渐长大 → 学会为自己的选择承担后果 → 青少年违反交通规则可能要交罚款",
+                "key": "In fact, as children grow older, they should learn to face the consequences of their choices."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/43-p2-review10-d85a66b8b5a4.mp3",
+                "duration": 41.776,
+                "answerAt": 18.136
+              },
+              "20": {
+                "src": "audio/43-p2-review20-53a59ceedab5.mp3",
+                "duration": 51.776,
+                "answerAt": 28.136
+              }
+            }
+          }
+        },
+        {
+          "label": "主论证",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Nevertheless, these arguments are largely outweighed by the fact that "
+            },
+            {
+              "bold": true,
+              "text": "parental responsibility"
+            },
+            {
+              "bold": true,
+              "text": " can benefit both children and others"
+            },
+            {
+              "bold": false,
+              "text": ". To begin with, "
+            },
+            {
+              "bold": true,
+              "text": "legal responsibility can encourage parents to "
+            },
+            {
+              "bold": true,
+              "text": "monitor"
+            },
+            {
+              "bold": true,
+              "text": " their children more closely"
+            },
+            {
+              "bold": false,
+              "text": ". This is because "
+            },
+            {
+              "bold": true,
+              "text": "parents may face "
+            },
+            {
+              "bold": true,
+              "text": "legal consequences"
+            },
+            {
+              "bold": true,
+              "text": " if their children cause harm"
+            },
+            {
+              "bold": false,
+              "text": ". For example, "
+            },
+            {
+              "bold": true,
+              "text": "parents who know they may be held responsible may keep "
+            },
+            {
+              "bold": true,
+              "text": "matches"
+            },
+            {
+              "bold": true,
+              "text": " away from a young child to prevent a fire"
+            },
+            {
+              "bold": false,
+              "text": ". Moreover, "
+            },
+            {
+              "bold": true,
+              "text": "parents' legal responsibility can help "
+            },
+            {
+              "bold": true,
+              "text": "victims receive compensation"
+            },
+            {
+              "bold": false,
+              "text": ". More specifically, "
+            },
+            {
+              "bold": true,
+              "text": "children may be unable to pay for the damage they cause"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "if a child damages a classmate's "
+            },
+            {
+              "bold": true,
+              "text": "laptop"
+            },
+            {
+              "bold": true,
+              "text": ", their parents can pay for the repair"
+            },
+            {
+              "bold": false,
+              "text": ". Therefore, "
+            },
+            {
+              "bold": true,
+              "text": "parental responsibility can encourage "
+            },
+            {
+              "bold": true,
+              "text": "parental monitoring"
+            },
+            {
+              "bold": true,
+              "text": " and help victims "
+            },
+            {
+              "bold": true,
+              "text": "receive compensation"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 3,
+          "text": "Nevertheless, these arguments are largely outweighed by the fact that parental responsibility can benefit both children and others. To begin with, legal responsibility can encourage parents to monitor their children more closely. This is because parents may face legal consequences if their children cause harm. For example, parents who know they may be held responsible may keep matches away from a young child to prevent a fire. Moreover, parents' legal responsibility can help victims receive compensation. More specifically, children may be unable to pay for the damage they cause. For instance, if a child damages a classmate's laptop, their parents can pay for the repair. Therefore, parental responsibility can encourage parental monitoring and help victims receive compensation.",
+          "audio": {
+            "src": "audio/43-p3-fae2cf39ec78.mp3",
+            "duration": 48.024
+          },
+          "review": {
+            "question": "让父母担责能给孩子和受害者带来哪些好处？分别想一个例子。",
+            "points": [
+              {
+                "logic": "父母可能要担责 → 更主动监督孩子 → 把火柴放到孩子够不到的地方",
+                "key": "To begin with, legal responsibility can encourage parents to monitor their children more closely."
+              },
+              {
+                "logic": "孩子未必赔得起 → 父母可以承担赔偿 → 为同学的笔记本电脑付维修费",
+                "key": "Moreover, parents' legal responsibility can help victims receive compensation."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/43-p3-review10-b43c70e656cf.mp3",
+                "duration": 67.288,
+                "answerAt": 19.264
+              },
+              "20": {
+                "src": "audio/43-p3-review20-c1860a58e716.mp3",
+                "duration": 77.288,
+                "answerAt": 29.264
+              }
+            }
+          }
+        },
+        {
+          "label": "结论",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In conclusion, while "
+            },
+            {
+              "bold": true,
+              "text": "children should gradually learn personal responsibility"
+            },
+            {
+              "bold": false,
+              "text": ", I remain convinced that "
+            },
+            {
+              "bold": true,
+              "text": "parents should bear legal responsibility for their children's actions"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 4,
+          "text": "In conclusion, while children should gradually learn personal responsibility, I remain convinced that parents should bear legal responsibility for their children's actions.",
+          "audio": {
+            "src": "audio/43-p4-e2eafa0085b9.mp3",
+            "duration": 9.6
+          }
+        }
+      ],
+      "notes": [
+        "responsible adj. / responsibility n.   be responsible adj. for sth  bear responsibility n. for sth",
+        "Bear/take legal responsibility  承担法律责任  grow older 长大  face the consequence of their chocies 承担自己选择带来的后果",
+        "pay a fine缴纳罚款  be held responsible/accountable for 为……承担责任",
+        "parental responsibility：parental 是形容词，表示“父母的”。这个表达比较概括、正式，适合谈论父母责任这个话题。parents’ responsibility：强调“父母所承担的责任”，比较直接，也容易理解和使用。",
+        "legal consequences法律后果  monitor 监督  keep matches away from 让火柴远离 victims受害者  receive compensation获得补偿",
+        "parental monitoring父母监控"
+      ],
+      "outline": [
+        {
+          "label": "立场",
+          "lines": [
+            "总体同意：父母应该为孩子的行为承担法律责任。"
+          ]
+        },
+        {
+          "label": "让步",
+          "lines": [
+            "孩子长大要学会为选择负责 → 青少年违反交通规则可能要交罚款。"
+          ]
+        },
+        {
+          "label": "主论证",
+          "lines": [
+            "可能担责 → 父母多监督 → 把火柴收好。",
+            "孩子赔不起 → 父母补偿受害者 → 付同学的电脑维修费。"
+          ]
+        },
+        {
+          "label": "扣题",
+          "lines": [
+            "孩子逐步学会负责，家长担责仍有价值。"
+          ]
+        }
+      ],
+      "audio": {
+        "src": "audio/43-full-b577820179ad.mp3",
+        "duration": 98.514
+      }
+    },
+    {
+      "id": 5,
+      "title": "公共交通网络",
+      "titleEn": "Transportation Networks",
+      "source": "https://ccnw5gkilcqf.feishu.cn/docx/Ps4edKLUYoaA3UxR3xZcDSginqg#doxcntuPYd48MIaBYfW9RWJevNf",
+      "prompt": "As cities expand, governments should look forward to creating better networks of public transport available for everyone rather than building more roads for the vehicle-owning population. To what extent do you agree or disagree?",
+      "promptZh": "标签：是否同意类、交通与城市发展、政府与公共政策\n随着城市不断扩张，政府应当着力建设面向全民的更完善公共交通网络，而不是为有车群体修建更多道路。你在多大程度上同意或反对这一观点？",
+      "paragraphs": [
+        {
+          "label": "开头",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In recent years, there has been growing discussion about "
+            },
+            {
+              "bold": true,
+              "text": "how governments should respond to urban expansion"
+            },
+            {
+              "bold": false,
+              "text": ". Some people claim that "
+            },
+            {
+              "bold": true,
+              "text": "building better public transport networks should be "
+            },
+            {
+              "bold": true,
+              "text": "prioritized"
+            },
+            {
+              "bold": true,
+              "text": " over constructing more roads for car owners"
+            },
+            {
+              "bold": false,
+              "text": ". I generally agree with this view for the following reasons."
+            }
+          ],
+          "index": 1,
+          "text": "In recent years, there has been growing discussion about how governments should respond to urban expansion. Some people claim that building better public transport networks should be prioritized over constructing more roads for car owners. I generally agree with this view for the following reasons.",
+          "audio": {
+            "src": "audio/5-p1-2bd1b6d4e254.mp3",
+            "duration": 17.016
+          }
+        },
+        {
+          "label": "让步",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Admittedly, proponents of the view that "
+            },
+            {
+              "bold": true,
+              "text": "building more roads should be prioritized"
+            },
+            {
+              "bold": false,
+              "text": " raise valid points. In fact, "
+            },
+            {
+              "bold": true,
+              "text": "new roads can make "
+            },
+            {
+              "bold": true,
+              "text": "travel"
+            },
+            {
+              "bold": true,
+              "text": " easier for people who"
+            },
+            {
+              "bold": true,
+              "text": " rely on"
+            },
+            {
+              "bold": true,
+              "text": " cars"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "a new road can give drivers another "
+            },
+            {
+              "bold": true,
+              "text": "route"
+            },
+            {
+              "bold": true,
+              "text": " when "
+            },
+            {
+              "bold": true,
+              "text": "existing roads"
+            },
+            {
+              "bold": true,
+              "text": " are crowded"
+            },
+            {
+              "bold": false,
+              "text": ". Thus, it is understandable why some people argue that "
+            },
+            {
+              "bold": true,
+              "text": "road construction should be prioritized"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 2,
+          "text": "Admittedly, proponents of the view that building more roads should be prioritized raise valid points. In fact, new roads can make travel easier for people who rely on cars. For instance, a new road can give drivers another route when existing roads are crowded. Thus, it is understandable why some people argue that road construction should be prioritized.",
+          "audio": {
+            "src": "audio/5-p2-eebf2fbc8367.mp3",
+            "duration": 22.992
+          },
+          "review": {
+            "question": "新道路对哪类人有帮助？道路拥堵时，新道路能提供什么？",
+            "points": [
+              {
+                "logic": "开车的人依赖道路 → 新道路增加路线选择 → 原有道路拥堵时可以走另一条路",
+                "key": "In fact, new roads can make travel easier for people who rely on cars."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/5-p2-review10-41c789b863df.mp3",
+                "duration": 42.16,
+                "answerAt": 19.168
+              },
+              "20": {
+                "src": "audio/5-p2-review20-aaae21aa678b.mp3",
+                "duration": 52.16,
+                "answerAt": 29.168
+              }
+            }
+          }
+        },
+        {
+          "label": "主论证",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Nevertheless, these arguments are largely outweighed by the fact that "
+            },
+            {
+              "bold": true,
+              "text": "better public transport benefits a growing city"
+            },
+            {
+              "bold": false,
+              "text": ". To begin with, "
+            },
+            {
+              "bold": true,
+              "text": "developing better public transport networks can help people travel more efficiently"
+            },
+            {
+              "bold": false,
+              "text": ". This is because "
+            },
+            {
+              "bold": true,
+              "text": "people can take the subway to avoid traffic jams and spend less time travelling"
+            },
+            {
+              "bold": false,
+              "text": ". For example, "
+            },
+            {
+              "bold": true,
+              "text": "after I started "
+            },
+            {
+              "bold": true,
+              "text": "taking "
+            },
+            {
+              "bold": true,
+              "text": "a new subway line in Shanghai, my "
+            },
+            {
+              "bold": true,
+              "text": "daily commute time"
+            },
+            {
+              "bold": true,
+              "text": " was "
+            },
+            {
+              "bold": true,
+              "text": "reduced by half"
+            },
+            {
+              "bold": false,
+              "text": ". Moreover, "
+            },
+            {
+              "bold": true,
+              "text": "constructing better public transport networks can make travel more convenient for people without cars"
+            },
+            {
+              "bold": false,
+              "text": ". More specifically, "
+            },
+            {
+              "bold": true,
+              "text": "people without cars can use "
+            },
+            {
+              "bold": true,
+              "text": "affordable buses and trains"
+            },
+            {
+              "bold": true,
+              "text": " to "
+            },
+            {
+              "bold": true,
+              "text": "reach"
+            },
+            {
+              "bold": true,
+              "text": " schools and workplaces"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "when I was in high school, I used public transport to travel to school"
+            },
+            {
+              "bold": false,
+              "text": ". Therefore, "
+            },
+            {
+              "bold": true,
+              "text": "better public transport can improve travel efficiency and serve people without cars"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 3,
+          "text": "Nevertheless, these arguments are largely outweighed by the fact that better public transport benefits a growing city. To begin with, developing better public transport networks can help people travel more efficiently. This is because people can take the subway to avoid traffic jams and spend less time travelling. For example, after I started taking a new subway line in Shanghai, my daily commute time was reduced by half. Moreover, constructing better public transport networks can make travel more convenient for people without cars. More specifically, people without cars can use affordable buses and trains to reach schools and workplaces. For instance, when I was in high school, I used public transport to travel to school. Therefore, better public transport can improve travel efficiency and serve people without cars.",
+          "audio": {
+            "src": "audio/5-p3-b5a9665cb7ee.mp3",
+            "duration": 50.448
+          },
+          "review": {
+            "question": "公共交通的两个主要好处是什么？回想上海通勤和高中上学的例子。",
+            "points": [
+              {
+                "logic": "地铁避开堵车 → 节省通勤时间 → 上海新地铁线让通勤时间减半",
+                "key": "This is because people can take the subway to avoid traffic jams and spend less time travelling."
+              },
+              {
+                "logic": "无车人群也能出行 → 平价公交和火车连接学校与工作地 → 高中靠公共交通上学",
+                "key": "More specifically, people without cars can use affordable buses and trains to reach schools and workplaces."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/5-p3-review10-b82e2af103c5.mp3",
+                "duration": 70.072,
+                "answerAt": 19.624
+              },
+              "20": {
+                "src": "audio/5-p3-review20-7b04d131603e.mp3",
+                "duration": 80.072,
+                "answerAt": 29.624
+              }
+            }
+          }
+        },
+        {
+          "label": "结论",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In conclusion, while "
+            },
+            {
+              "bold": true,
+              "text": "building more roads may have some benefits"
+            },
+            {
+              "bold": false,
+              "text": ", I remain convinced that "
+            },
+            {
+              "bold": true,
+              "text": "developing better public transport networks should be prioritized over building more roads for car owners"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 4,
+          "text": "In conclusion, while building more roads may have some benefits, I remain convinced that developing better public transport networks should be prioritized over building more roads for car owners.",
+          "audio": {
+            "src": "audio/5-p4-79db764b97bd.mp3",
+            "duration": 10.896
+          }
+        }
+      ],
+      "notes": [
+        "Prioritized 优先  travel 出行  rely on 依赖  route 路线  exiting roads  现有道路  daily commute time 日常通行时间  reduced by half 减少一半",
+        "Take a subway 乘坐地铁  affordable buses and trains 价格亲民的公交与火车  reach 到达"
+      ],
+      "outline": [
+        {
+          "label": "立场",
+          "lines": [
+            "同意：城市扩张时优先发展公共交通。"
+          ]
+        },
+        {
+          "label": "让步",
+          "lines": [
+            "修路能给开车的人多一条路线 → 遇到拥堵可以绕行。"
+          ]
+        },
+        {
+          "label": "主论证",
+          "lines": [
+            "地铁避开地面拥堵 → 更快 → 上海新线让通勤减半。",
+            "平价公交和火车 → 无车也能到学校和单位 → 高中搭公共交通上学。"
+          ]
+        },
+        {
+          "label": "扣题",
+          "lines": [
+            "新路有用，改善公交更值得优先。"
+          ]
+        }
+      ],
+      "audio": {
+        "src": "audio/5-full-ea579bd595f2.mp3",
+        "duration": 103.002
+      }
+    },
+    {
+      "id": 35,
+      "title": "大众传媒",
+      "titleEn": "Mass Media",
+      "source": "https://ccnw5gkilcqf.feishu.cn/docx/Ps4edKLUYoaA3UxR3xZcDSginqg#doxcnaenBeF4oKf1PrRnEbYouub",
+      "prompt": "The mass media, such as TV, radio and newspapers, have an influence on people, particularly on younger generations. It plays a pivotal role in shaping the opinions of people, especially teenagers and young people. To what extent do you agree with this? Please give examples.",
+      "promptZh": "电视、⼴播、报纸等⼤众媒体，会对⼈们产⽣影响，对年轻⼀代的影响尤为显著。⼤众媒体在塑造⼈们（尤其是⻘少年和⻘年群体）的观念⽅⾯，发挥着关键作⽤。你在多⼤程度上认同这⼀观点？请举例说明。",
+      "paragraphs": [
+        {
+          "label": "开头",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In recent years, there has been growing discussion about "
+            },
+            {
+              "bold": true,
+              "text": "the influence of mass media"
+            },
+            {
+              "bold": false,
+              "text": ". Some people claim that "
+            },
+            {
+              "bold": true,
+              "text": "mass media can play a vital role in shaping the opinions of teenagers and young people"
+            },
+            {
+              "bold": false,
+              "text": ". I generally agree with this view for the following reasons."
+            }
+          ],
+          "index": 1,
+          "text": "In recent years, there has been growing discussion about the influence of mass media. Some people claim that mass media can play a vital role in shaping the opinions of teenagers and young people. I generally agree with this view for the following reasons.",
+          "audio": {
+            "src": "audio/35-p1-f40a82330ec9.mp3",
+            "duration": 15.528
+          }
+        },
+        {
+          "label": "论点一",
+          "runs": [
+            {
+              "bold": false,
+              "text": "To begin with, "
+            },
+            {
+              "bold": true,
+              "text": "mass media can influence young people's views on environmental issues"
+            },
+            {
+              "bold": false,
+              "text": ". This is because "
+            },
+            {
+              "bold": true,
+              "text": "TV programmes can show how people's daily habits affect the environment"
+            },
+            {
+              "bold": false,
+              "text": ". For example, "
+            },
+            {
+              "bold": true,
+              "text": "a programme may show how plastic waste in the ocean harms marine animals"
+            },
+            {
+              "bold": false,
+              "text": ". This means that "
+            },
+            {
+              "bold": true,
+              "text": "young people may realise that their everyday choices can affect marine life"
+            },
+            {
+              "bold": false,
+              "text": ". Thus, "
+            },
+            {
+              "bold": true,
+              "text": "mass media can influence how young people think about protecting the environment in their daily lives"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 2,
+          "text": "To begin with, mass media can influence young people's views on environmental issues. This is because TV programmes can show how people's daily habits affect the environment. For example, a programme may show how plastic waste in the ocean harms marine animals. This means that young people may realise that their everyday choices can affect marine life. Thus, mass media can influence how young people think about protecting the environment in their daily lives.",
+          "audio": {
+            "src": "audio/35-p2-0d9792e69f5a.mp3",
+            "duration": 28.584
+          },
+          "review": {
+            "question": "媒体怎样影响年轻人的环保观念？原文举了什么例子？",
+            "points": [
+              {
+                "logic": "电视节目展示日常行为的影响 → 海洋塑料伤害动物 → 年轻人意识到自己的选择也会影响海洋生物",
+                "key": "TV programmes can show how people's daily habits affect the environment."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/35-p2-review10-2aee60cf27cc.mp3",
+                "duration": 46.84,
+                "answerAt": 18.256
+              },
+              "20": {
+                "src": "audio/35-p2-review20-58df97746c2e.mp3",
+                "duration": 56.84,
+                "answerAt": 28.256
+              }
+            }
+          }
+        },
+        {
+          "label": "论点二",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Moreover, "
+            },
+            {
+              "bold": true,
+              "text": "mass media can shape young people's views on lifestyle choices"
+            },
+            {
+              "bold": false,
+              "text": ". More specifically, "
+            },
+            {
+              "bold": true,
+              "text": "TV advertisements can make food and drinks look attractive to young people"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "an advertisement may present a sugary drink as fun and enjoyable"
+            },
+            {
+              "bold": false,
+              "text": ". This means that "
+            },
+            {
+              "bold": true,
+              "text": "young viewers may focus on how enjoyable the drink looks instead of thinking about its sugar content"
+            },
+            {
+              "bold": false,
+              "text": ". Therefore, "
+            },
+            {
+              "bold": true,
+              "text": "mass media can influence how young people think about their everyday choices, including what they drink"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 3,
+          "text": "Moreover, mass media can shape young people's views on lifestyle choices. More specifically, TV advertisements can make food and drinks look attractive to young people. For instance, an advertisement may present a sugary drink as fun and enjoyable. This means that young viewers may focus on how enjoyable the drink looks instead of thinking about its sugar content. Therefore, mass media can influence how young people think about their everyday choices, including what they drink.",
+          "audio": {
+            "src": "audio/35-p3-df2b8cbb71e0.mp3",
+            "duration": 29.88
+          },
+          "review": {
+            "question": "广告怎样影响年轻人的生活方式？含糖饮料广告让他们注意什么？",
+            "points": [
+              {
+                "logic": "广告让食品和饮料显得有吸引力 → 把含糖饮料拍得好玩好喝 → 年轻人只顾饮料有多好喝，容易忽略含糖量",
+                "key": "More specifically, TV advertisements can make food and drinks look attractive to young people."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/35-p3-review10-53274d062089.mp3",
+                "duration": 49.216,
+                "answerAt": 19.336
+              },
+              "20": {
+                "src": "audio/35-p3-review20-8f1024380154.mp3",
+                "duration": 59.216,
+                "answerAt": 29.336
+              }
+            }
+          }
+        },
+        {
+          "label": "结论",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In conclusion, I remain convinced that "
+            },
+            {
+              "bold": true,
+              "text": "mass media can play an important role in shaping young people's opinions"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 4,
+          "text": "In conclusion, I remain convinced that mass media can play an important role in shaping young people's opinions.",
+          "audio": {
+            "src": "audio/35-p4-57dec94827d2.mp3",
+            "duration": 6.888
+          }
+        }
+      ],
+      "notes": [
+        "attitude towards sth 对某事物的态度   TV advertisements 电视广告  present A as B 把 A 表现为 B",
+        "appear/look attractive to (make + 事物 + appear + 形容词 + to + 人)对……来说显得有吸引力"
+      ],
+      "outline": [
+        {
+          "label": "立场",
+          "lines": [
+            "同意：大众传媒能影响年轻人的观念。"
+          ]
+        },
+        {
+          "label": "论点一",
+          "lines": [
+            "环保观念 → 电视展示行为后果 → 海洋塑料伤害动物，年轻人重新看待日常选择。"
+          ]
+        },
+        {
+          "label": "论点二",
+          "lines": [
+            "消费观念 → 广告把饮料拍得好玩好喝 → 年轻人容易忽略含糖量。"
+          ]
+        },
+        {
+          "label": "扣题",
+          "lines": [
+            "从环保到日常消费，媒体影响年轻人怎么看待自己的选择。"
+          ]
+        }
+      ],
+      "audio": {
+        "src": "audio/35-full-7262e1e72bd7.mp3",
+        "duration": 82.53
+      }
+    },
+    {
+      "id": 102,
+      "title": "经验",
+      "titleEn": "Experience",
+      "source": "https://ccnw5gkilcqf.feishu.cn/docx/Ps4edKLUYoaA3UxR3xZcDSginqg#doxcn6Ae40AzympRzplo9amidlc",
+      "prompt": "Experience is the best teacher. Some people believe it is more effective than formal school study and books; what do you think?",
+      "promptZh": "“经验是最好的⽼师。”有些⼈认为，经验⽐学校的正规学习和书本知识更有效，你怎么看？",
+      "paragraphs": [
+        {
+          "label": "开头",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In recent years, there has been growing discussion about "
+            },
+            {
+              "bold": true,
+              "text": "different ways of learning"
+            },
+            {
+              "bold": false,
+              "text": ". Some people claim that "
+            },
+            {
+              "bold": true,
+              "text": "experience is more effective than formal school learning and books"
+            },
+            {
+              "bold": false,
+              "text": ". I generally "
+            },
+            {
+              "bold": true,
+              "text": "disagree"
+            },
+            {
+              "bold": false,
+              "text": " with this view for the following reasons."
+            }
+          ],
+          "index": 1,
+          "text": "In recent years, there has been growing discussion about different ways of learning. Some people claim that experience is more effective than formal school learning and books. I generally disagree with this view for the following reasons.",
+          "audio": {
+            "src": "audio/102-p1-dfa614dbe7b8.mp3",
+            "duration": 13.944
+          }
+        },
+        {
+          "label": "让步",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Admittedly, proponents of the view that "
+            },
+            {
+              "bold": true,
+              "text": "experience is more effective"
+            },
+            {
+              "bold": false,
+              "text": " raise valid points. In fact, "
+            },
+            {
+              "bold": true,
+              "text": "experience can help people develop practical skills in real situations"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "I have experience working for an architecture company where I learned how to present my designs to clients"
+            },
+            {
+              "bold": false,
+              "text": ". Thus, it is understandable why some people argue that "
+            },
+            {
+              "bold": true,
+              "text": "experience is more effective than formal learning"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 2,
+          "text": "Admittedly, proponents of the view that experience is more effective raise valid points. In fact, experience can help people develop practical skills in real situations. For instance, I have experience working for an architecture company where I learned how to present my designs to clients. Thus, it is understandable why some people argue that experience is more effective than formal learning.",
+          "audio": {
+            "src": "audio/102-p2-1ca16f8d893b.mp3",
+            "duration": 23.688
+          },
+          "review": {
+            "question": "实际经验能培养什么能力？回想建筑公司的例子。",
+            "points": [
+              {
+                "logic": "在真实场景中做事 → 培养实用技能 → 在建筑公司学会向客户展示设计",
+                "key": "In fact, experience can help people develop practical skills in real situations."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/102-p2-review10-e4e7560b19c3.mp3",
+                "duration": 41.152,
+                "answerAt": 17.464
+              },
+              "20": {
+                "src": "audio/102-p2-review20-9c23b4e7db61.mp3",
+                "duration": 51.152,
+                "answerAt": 27.464
+              }
+            }
+          }
+        },
+        {
+          "label": "主论证",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Nevertheless, these arguments are largely outweighed by the fact that "
+            },
+            {
+              "bold": true,
+              "text": "formal school learning and books provide students with structured knowledge and feedback"
+            },
+            {
+              "bold": false,
+              "text": ". To begin with, "
+            },
+            {
+              "bold": true,
+              "text": "formal learning helps students build knowledge systematically"
+            },
+            {
+              "bold": false,
+              "text": ". This is because "
+            },
+            {
+              "bold": true,
+              "text": "courses and books allow students to learn from existing knowledge"
+            },
+            {
+              "bold": false,
+              "text": ". For example, "
+            },
+            {
+              "bold": true,
+              "text": "students can learn maths rules from books instead of discovering them by themselves"
+            },
+            {
+              "bold": false,
+              "text": ". Moreover, "
+            },
+            {
+              "bold": true,
+              "text": "formal learning provides students with feedback to help them improve"
+            },
+            {
+              "bold": false,
+              "text": ". More specifically, "
+            },
+            {
+              "bold": true,
+              "text": "examinations help students identify gaps in their knowledge"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "after a mathematics exam in high school, I reviewed my mistakes and enhanced my understanding of those topics"
+            },
+            {
+              "bold": false,
+              "text": ". Therefore, "
+            },
+            {
+              "bold": true,
+              "text": "formal learning helps students build knowledge and improve through feedback"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 3,
+          "text": "Nevertheless, these arguments are largely outweighed by the fact that formal school learning and books provide students with structured knowledge and feedback. To begin with, formal learning helps students build knowledge systematically. This is because courses and books allow students to learn from existing knowledge. For example, students can learn maths rules from books instead of discovering them by themselves. Moreover, formal learning provides students with feedback to help them improve. More specifically, examinations help students identify gaps in their knowledge. For instance, after a mathematics exam in high school, I reviewed my mistakes and enhanced my understanding of those topics. Therefore, formal learning helps students build knowledge and improve through feedback.",
+          "audio": {
+            "src": "audio/102-p3-9ab8f370cf66.mp3",
+            "duration": 47.016
+          },
+          "review": {
+            "question": "学校和书本怎样帮助学习？用数学规则和考后复盘分别举例。",
+            "points": [
+              {
+                "logic": "课程和书本提供现成知识 → 系统学习 → 直接从书上学数学规则",
+                "key": "To begin with, formal learning helps students build knowledge systematically."
+              },
+              {
+                "logic": "考试给出反馈 → 找到知识漏洞 → 高中数学考后复盘错题，加深理解",
+                "key": "Moreover, formal learning provides students with feedback to help them improve."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/102-p3-review10-f963fd0f207d.mp3",
+                "duration": 66.352,
+                "answerAt": 19.336
+              },
+              "20": {
+                "src": "audio/102-p3-review20-b9913398d67b.mp3",
+                "duration": 76.352,
+                "answerAt": 29.336
+              }
+            }
+          }
+        },
+        {
+          "label": "结论",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In conclusion, while "
+            },
+            {
+              "bold": true,
+              "text": "experience"
+            },
+            {
+              "bold": false,
+              "text": " may have some "
+            },
+            {
+              "bold": true,
+              "text": "merits"
+            },
+            {
+              "bold": false,
+              "text": ", I remain convinced that "
+            },
+            {
+              "bold": true,
+              "text": "formal school learning and books are generally more effective"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 4,
+          "text": "In conclusion, while experience may have some merits, I remain convinced that formal school learning and books are generally more effective.",
+          "audio": {
+            "src": "audio/102-p4-fa0a3be165ba.mp3",
+            "duration": 7.968
+          }
+        }
+      ],
+      "notes": [
+        "a systematic way to learn：系统的学习方式",
+        "build on knowledge developed by others：以前人积累的知识为基础",
+        "identify mistakes and review weak areas：发现错误并复习薄弱之处"
+      ],
+      "outline": [
+        {
+          "label": "立场",
+          "lines": [
+            "总体认为，学校学习和书本比单靠经验更有效。"
+          ]
+        },
+        {
+          "label": "让步",
+          "lines": [
+            "实际工作练技能 → 在建筑公司学会向客户展示设计。"
+          ]
+        },
+        {
+          "label": "主论证",
+          "lines": [
+            "有组织的知识 → 系统学习 → 从书里学数学规则。",
+            "考试给反馈 → 找出知识漏洞 → 复盘高中数学错题。"
+          ]
+        },
+        {
+          "label": "扣题",
+          "lines": [
+            "经验有价值，学校和书本在系统学习与反馈上更有帮助。"
+          ]
+        }
+      ],
+      "audio": {
+        "src": "audio/102-full-c4c1cce85c6d.mp3",
+        "duration": 94.266
+      }
+    },
+    {
+      "id": 106,
+      "title": "高效学习",
+      "titleEn": "Effective Study",
+      "source": "https://ccnw5gkilcqf.feishu.cn/docx/Ps4edKLUYoaA3UxR3xZcDSginqg#doxcn4Ikrq2AgJPhajFLnMad0bf",
+      "prompt": "Effective study requires time, comfort and peace. It is impossible to combine a student's learning with employment because one may distract the other. To what extent do you think the statements are realistic? Give your opinion with examples.",
+      "promptZh": "有效的学习需要时间、舒适的环境和安宁的氛围。有⼈认为，学⽣⽆法兼顾学业与⼯作，因为两者可能会互相⼲扰。你认为这种说法在多⼤程度上是现实的？请结合例⼦给出你的观点。",
+      "paragraphs": [
+        {
+          "label": "开头",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In recent years, there has been growing discussion about "
+            },
+            {
+              "bold": true,
+              "text": "balancing study and work"
+            },
+            {
+              "bold": false,
+              "text": ". Some people claim that"
+            },
+            {
+              "bold": true,
+              "text": " it is impossible to combine a student's learning with employment"
+            },
+            {
+              "bold": false,
+              "text": ". I generally disagree with this view for the following reasons."
+            }
+          ],
+          "index": 1,
+          "text": "In recent years, there has been growing discussion about balancing study and work. Some people claim that it is impossible to combine a student's learning with employment. I generally disagree with this view for the following reasons.",
+          "audio": {
+            "src": "audio/106-p1-aed64cb0253a.mp3",
+            "duration": 13.992
+          }
+        },
+        {
+          "label": "让步",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Admittedly, proponents of the view that "
+            },
+            {
+              "bold": true,
+              "text": "students cannot work and study at the same time"
+            },
+            {
+              "bold": false,
+              "text": " raise valid points. In fact, "
+            },
+            {
+              "bold": true,
+              "text": "working long hours may leave students with less time and energy to study"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "a student who works until late at night may be too tired to concentrate on studying"
+            },
+            {
+              "bold": false,
+              "text": ". "
+            },
+            {
+              "bold": false,
+              "text": "Thus, it is understandable why some people argue that "
+            },
+            {
+              "bold": true,
+              "text": "balancing study and work can be difficult"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 2,
+          "text": "Admittedly, proponents of the view that students cannot work and study at the same time raise valid points. In fact, working long hours may leave students with less time and energy to study. For instance, a student who works until late at night may be too tired to concentrate on studying. Thus, it is understandable why some people argue that balancing study and work can be difficult.",
+          "audio": {
+            "src": "audio/106-p2-d2aff4ec4036.mp3",
+            "duration": 23.736
+          },
+          "review": {
+            "question": "什么样的工作安排会让学习变难？原文用什么场景说明？",
+            "points": [
+              {
+                "logic": "工作时间太长 → 学习时间和精力减少 → 工作到深夜后累得无法集中",
+                "key": "In fact, working long hours may leave students with less time and energy to study."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/106-p2-review10-57bcbc603aed.mp3",
+                "duration": 42.352,
+                "answerAt": 18.616
+              },
+              "20": {
+                "src": "audio/106-p2-review20-b12f2e2b486d.mp3",
+                "duration": 52.352,
+                "answerAt": 28.616
+              }
+            }
+          }
+        },
+        {
+          "label": "主论证",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Nevertheless, these arguments are largely outweighed by the fact that "
+            },
+            {
+              "bold": true,
+              "text": "students can still study effectively while working reasonable hours"
+            },
+            {
+              "bold": false,
+              "text": ". To begin with, "
+            },
+            {
+              "bold": true,
+              "text": "students can use "
+            },
+            {
+              "bold": true,
+              "text": "short periods of time"
+            },
+            {
+              "bold": true,
+              "text": " to "
+            },
+            {
+              "bold": true,
+              "text": "review familiar material"
+            },
+            {
+              "bold": false,
+              "text": ". This is because "
+            },
+            {
+              "bold": true,
+              "text": "simple study tasks do not always require a quiet place"
+            },
+            {
+              "bold": false,
+              "text": ". For example, "
+            },
+            {
+              "bold": true,
+              "text": "when I worked part-time, I reviewed vocabulary and listened to "
+            },
+            {
+              "bold": true,
+              "text": "recorded lessons"
+            },
+            {
+              "bold": true,
+              "text": " on the subway home"
+            },
+            {
+              "bold": false,
+              "text": ". Moreover, "
+            },
+            {
+              "bold": true,
+              "text": "proper time management"
+            },
+            {
+              "bold": true,
+              "text": " can help students balance work and study"
+            },
+            {
+              "bold": false,
+              "text": ". More specifically, "
+            },
+            {
+              "bold": true,
+              "text": "they can schedule work "
+            },
+            {
+              "bold": true,
+              "text": "around"
+            },
+            {
+              "bold": true,
+              "text": " assignments and exams"
+            },
+            {
+              "bold": false,
+              "text": ". For instance,"
+            },
+            {
+              "bold": true,
+              "text": " when I was "
+            },
+            {
+              "bold": true,
+              "text": "at"
+            },
+            {
+              "bold": true,
+              "text": " university, I worked on "
+            },
+            {
+              "bold": true,
+              "text": "Saturdays"
+            },
+            {
+              "bold": true,
+              "text": " and did my assignments in the library on weekday evening"
+            },
+            {
+              "bold": true,
+              "text": "s"
+            },
+            {
+              "bold": false,
+              "text": ". Therefore, it is clear that "
+            },
+            {
+              "bold": true,
+              "text": "students can combine work and study by making good use of their time"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 3,
+          "text": "Nevertheless, these arguments are largely outweighed by the fact that students can still study effectively while working reasonable hours. To begin with, students can use short periods of time to review familiar material. This is because simple study tasks do not always require a quiet place. For example, when I worked part-time, I reviewed vocabulary and listened to recorded lessons on the subway home. Moreover, proper time management can help students balance work and study. More specifically, they can schedule work around assignments and exams. For instance, when I was at university, I worked on Saturdays and did my assignments in the library on weekday evenings. Therefore, it is clear that students can combine work and study by making good use of their time.",
+          "audio": {
+            "src": "audio/106-p3-79ef344dcae0.mp3",
+            "duration": 47.616
+          },
+          "review": {
+            "question": "边工作边学习有哪两种做法？回想地铁和周六工作的例子。",
+            "points": [
+              {
+                "logic": "利用碎片时间复习熟悉内容 → 简单任务对环境要求低 → 回家地铁上背词、听录课",
+                "key": "To begin with, students can use short periods of time to review familiar material."
+              },
+              {
+                "logic": "围绕作业和考试排班 → 给学习留时间 → 周六工作，工作日晚间在图书馆写作业",
+                "key": "More specifically, they can schedule work around assignments and exams."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/106-p3-review10-38493569fdc5.mp3",
+                "duration": 66.808,
+                "answerAt": 19.192
+              },
+              "20": {
+                "src": "audio/106-p3-review20-f77f3a60c3db.mp3",
+                "duration": 76.808,
+                "answerAt": 29.192
+              }
+            }
+          }
+        },
+        {
+          "label": "结论",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In conclusion, while "
+            },
+            {
+              "bold": true,
+              "text": "balancing study and work may be difficult"
+            },
+            {
+              "bold": false,
+              "text": ", I remain convinced that "
+            },
+            {
+              "bold": true,
+              "text": "this balance is possible through proper time management"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 4,
+          "text": "In conclusion, while balancing study and work may be difficult, I remain convinced that this balance is possible through proper time management.",
+          "audio": {
+            "src": "audio/106-p4-54597f738858.mp3",
+            "duration": 8.352
+          }
+        }
+      ],
+      "notes": [
+        "short periods of time 碎片化时间   familiar material熟悉的资料  part-time 兼职   recorded lessons 录制课程",
+        "on the subway home 回家地铁路上  proper time management 合理时间管理   around assignments and exams围绕作业和考试"
+      ],
+      "outline": [
+        {
+          "label": "立场",
+          "lines": [
+            "工作和学习可以兼顾，工时需要合理。"
+          ]
+        },
+        {
+          "label": "让步",
+          "lines": [
+            "长工时挤压时间和精力 → 工作到深夜后难集中。"
+          ]
+        },
+        {
+          "label": "主论证",
+          "lines": [
+            "碎片时间复习熟悉内容 → 地铁上背词、听录课。",
+            "围绕作业和考试排班 → 周六工作，工作日晚上去图书馆。"
+          ]
+        },
+        {
+          "label": "扣题",
+          "lines": [
+            "合理安排时间，边工作边学习可行。"
+          ]
+        }
+      ],
+      "audio": {
+        "src": "audio/106-full-d51beff4097a.mp3",
+        "duration": 95.346
+      }
+    },
+    {
+      "id": 184,
+      "title": "AI 翻译与外语学习",
+      "titleEn": "Foreign Languages",
+      "source": "https://ccnw5gkilcqf.feishu.cn/docx/Ps4edKLUYoaA3UxR3xZcDSginqg#doxcnT1QUKv1F7drljW51mwXkPe",
+      "prompt": "While artificial intelligence becomes so advanced, people can use computers to translate foreign languages. That makes learning a foreign language unnecessary. To what extent do you agree with it?",
+      "promptZh": "标签：是否同意类、科技与人工智能\n随着人工智能发展得愈发先进，人们可以借助计算机完成外语翻译，这就让学习外语变得没有必要了。你在多大程度上认同这一观点？",
+      "paragraphs": [
+        {
+          "label": "开头",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In recent years, there has been growing discussion about "
+            },
+            {
+              "bold": true,
+              "text": "the necessity of learning a foreign language"
+            },
+            {
+              "bold": false,
+              "text": ". Some people claim that "
+            },
+            {
+              "bold": true,
+              "text": "artificial intelligence makes foreign language learning unnecessary"
+            },
+            {
+              "bold": false,
+              "text": ". I generally "
+            },
+            {
+              "bold": false,
+              "text": "disagree"
+            },
+            {
+              "bold": false,
+              "text": " with this view for the following reasons."
+            }
+          ],
+          "index": 1,
+          "text": "In recent years, there has been growing discussion about the necessity of learning a foreign language. Some people claim that artificial intelligence makes foreign language learning unnecessary. I generally disagree with this view for the following reasons.",
+          "audio": {
+            "src": "audio/184-p1-03605df490d8.mp3",
+            "duration": 14.904
+          }
+        },
+        {
+          "label": "让步",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Admittedly, proponents of the view that "
+            },
+            {
+              "bold": true,
+              "text": "foreign-language learning is unnecessary"
+            },
+            {
+              "bold": false,
+              "text": " raise valid points. In fact, "
+            },
+            {
+              "bold": true,
+              "text": "advanced AI tools can "
+            },
+            {
+              "bold": true,
+              "text": "make it easier to"
+            },
+            {
+              "bold": true,
+              "text": " access information"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "people who are "
+            },
+            {
+              "bold": true,
+              "text": "not good at"
+            },
+            {
+              "bold": true,
+              "text": " English can read English news more easily "
+            },
+            {
+              "bold": true,
+              "text": "with the help of"
+            },
+            {
+              "bold": true,
+              "text": " AI translation tools"
+            },
+            {
+              "bold": false,
+              "text": ". Thus, it is understandable why some people argue that "
+            },
+            {
+              "bold": true,
+              "text": "people "
+            },
+            {
+              "bold": true,
+              "text": "don't have to"
+            },
+            {
+              "bold": true,
+              "text": " spend time learning foreign languages"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 2,
+          "text": "Admittedly, proponents of the view that foreign-language learning is unnecessary raise valid points. In fact, advanced AI tools can make it easier to access information. For instance, people who are not good at English can read English news more easily with the help of AI translation tools. Thus, it is understandable why some people argue that people don't have to spend time learning foreign languages.",
+          "audio": {
+            "src": "audio/184-p2-b91d8da7ab08.mp3",
+            "duration": 24.816
+          },
+          "review": {
+            "question": "AI 翻译能帮谁更容易获取什么信息？回想原文的例子。",
+            "points": [
+              {
+                "logic": "AI 翻译降低语言门槛 → 英语不太好的人也能获取英文信息 → 借助工具读英文新闻",
+                "key": "In fact, advanced AI tools can make it easier to access information."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/184-p2-review10-b9ffabf69728.mp3",
+                "duration": 44.224,
+                "answerAt": 19.408
+              },
+              "20": {
+                "src": "audio/184-p2-review20-627663588bce.mp3",
+                "duration": 54.224,
+                "answerAt": 29.408
+              }
+            }
+          }
+        },
+        {
+          "label": "主论证",
+          "runs": [
+            {
+              "bold": false,
+              "text": "Nevertheless, these arguments are largely outweighed by the fact that "
+            },
+            {
+              "bold": true,
+              "text": "learning a foreign language offers benefits that AI translation "
+            },
+            {
+              "bold": true,
+              "text": "cannot fully replace."
+            },
+            {
+              "bold": false,
+              "text": " To begin with, "
+            },
+            {
+              "bold": true,
+              "text": "learning a foreign language can help people understand other cultures better"
+            },
+            {
+              "bold": false,
+              "text": ". This is because "
+            },
+            {
+              "bold": true,
+              "text": "they can learn about "
+            },
+            {
+              "bold": true,
+              "text": "local humour, values and customs"
+            },
+            {
+              "bold": true,
+              "text": " through the language"
+            },
+            {
+              "bold": false,
+              "text": ". For example, "
+            },
+            {
+              "bold": true,
+              "text": "a reader who understands English may "
+            },
+            {
+              "bold": true,
+              "text": "enjoy jokes"
+            },
+            {
+              "bold": true,
+              "text": " in an English novel, which are difficult to translate"
+            },
+            {
+              "bold": false,
+              "text": ". Moreover, "
+            },
+            {
+              "bold": true,
+              "text": "learning a foreign language can make communication more natural"
+            },
+            {
+              "bold": false,
+              "text": ". More specifically, "
+            },
+            {
+              "bold": true,
+              "text": "people can "
+            },
+            {
+              "bold": true,
+              "text": "respond directly"
+            },
+            {
+              "bold": true,
+              "text": " without "
+            },
+            {
+              "bold": true,
+              "text": "checking a translation app during a conversation"
+            },
+            {
+              "bold": false,
+              "text": ". For instance, "
+            },
+            {
+              "bold": true,
+              "text": "a traveller who speaks English in the US can talk directly with local people, "
+            },
+            {
+              "bold": true,
+              "text": "making it easier to"
+            },
+            {
+              "bold": true,
+              "text": " make friends with them."
+            },
+            {
+              "bold": false,
+              "text": " Therefore, it is clear that "
+            },
+            {
+              "bold": true,
+              "text": "foreign-language learning remains necessary for cultural understanding and natural communication."
+            }
+          ],
+          "index": 3,
+          "text": "Nevertheless, these arguments are largely outweighed by the fact that learning a foreign language offers benefits that AI translation cannot fully replace. To begin with, learning a foreign language can help people understand other cultures better. This is because they can learn about local humour, values and customs through the language. For example, a reader who understands English may enjoy jokes in an English novel, which are difficult to translate. Moreover, learning a foreign language can make communication more natural. More specifically, people can respond directly without checking a translation app during a conversation. For instance, a traveller who speaks English in the US can talk directly with local people, making it easier to make friends with them. Therefore, it is clear that foreign-language learning remains necessary for cultural understanding and natural communication.",
+          "audio": {
+            "src": "audio/184-p3-8540495bb23b.mp3",
+            "duration": 51.984
+          },
+          "review": {
+            "question": "为什么还要学外语？回想读小说和旅行交流的两个例子。",
+            "points": [
+              {
+                "logic": "读懂语言里的幽默和习俗 → 更好理解当地文化 → 欣赏英文小说里难翻译的笑话",
+                "key": "To begin with, learning a foreign language can help people understand other cultures better."
+              },
+              {
+                "logic": "能直接开口回应 → 交流更自然 → 在美国旅行时直接和当地人聊天交朋友",
+                "key": "More specifically, people can respond directly without checking a translation app during a conversation."
+              }
+            ],
+            "audio": {
+              "10": {
+                "src": "audio/184-p3-review10-733e0d0317ff.mp3",
+                "duration": 71.44,
+                "answerAt": 19.456
+              },
+              "20": {
+                "src": "audio/184-p3-review20-9feaedd2ecd1.mp3",
+                "duration": 81.44,
+                "answerAt": 29.456
+              }
+            }
+          }
+        },
+        {
+          "label": "结论",
+          "runs": [
+            {
+              "bold": false,
+              "text": "In conclusion, while "
+            },
+            {
+              "bold": true,
+              "text": "AI translation"
+            },
+            {
+              "bold": false,
+              "text": " may have some "
+            },
+            {
+              "bold": true,
+              "text": "merits"
+            },
+            {
+              "bold": false,
+              "text": ", I remain convinced that "
+            },
+            {
+              "bold": true,
+              "text": "learning a foreign language is "
+            },
+            {
+              "bold": true,
+              "text": "ultimately"
+            },
+            {
+              "bold": true,
+              "text": " still necessary"
+            },
+            {
+              "bold": false,
+              "text": "."
+            }
+          ],
+          "index": 4,
+          "text": "In conclusion, while AI translation may have some merits, I remain convinced that learning a foreign language is ultimately still necessary.",
+          "audio": {
+            "src": "audio/184-p4-1a63d94e3856.mp3",
+            "duration": 8.376
+          }
+        }
+      ],
+      "notes": [
+        "local humour, values and customs 当地的幽默风格、价值观与习俗  make communication more natural让沟通更自然",
+        "checking a translation app during a conversation 对话过程中查看翻译应用  ultimately最终"
+      ],
+      "outline": [
+        {
+          "label": "立场",
+          "lines": [
+            "即使 AI 翻译普及，学习外语仍有必要。"
+          ]
+        },
+        {
+          "label": "让步",
+          "lines": [
+            "AI 降低语言门槛 → 英语不太好也能读英文新闻。"
+          ]
+        },
+        {
+          "label": "主论证",
+          "lines": [
+            "懂语言里的幽默和习俗 → 看懂英文小说里难翻译的笑话。",
+            "不用停下查翻译 → 聊天更自然 → 在美国旅行时直接和当地人聊天交朋友。"
+          ]
+        },
+        {
+          "label": "扣题",
+          "lines": [
+            "AI 翻译有用，文化理解和自然交流仍值得学外语。"
+          ]
+        }
+      ],
+      "audio": {
+        "src": "audio/184-full-4aa07bcbe222.mp3",
+        "duration": 101.73
+      }
+    }
+  ]
+}
