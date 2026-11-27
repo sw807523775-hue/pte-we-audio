@@ -320,30 +320,203 @@
         "Scoring standards评分标准  creative subjects 创意类学科  mark 批改   identify learning gaps  认识到学习差距   weak areas  薄弱项",
         "Receiving a low grammar score 收到一个低的语法成绩   worked on it 处理它  fair assessment 公平评估（assessment 指“评估”这件事或这个过程，是不可数名词，所以不用加 s）"
       ],
+      "mindMap": {
+        "question": "笔试能有效评估学生的学习吗？",
+        "branches": [
+          {
+            "label": "立场",
+            "summary": [
+              "同意，笔试能有效评估学习"
+            ],
+            "before": [
+              {
+                "label": "话题",
+                "zh": "教育体系如何评估学生的学习。",
+                "originals": [
+                  "In recent years, there has been growing discussion about how education systems assess students' learning."
+                ]
+              },
+              {
+                "label": "立场",
+                "zh": "同意正规笔试能有效评价学生的表现。",
+                "originals": [
+                  "Some people claim that written exams are an effective way to evaluate students' performance.",
+                  "I generally agree with this view for the following reasons."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          },
+          {
+            "label": "让步",
+            "summary": [
+              "创意能力难评"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "创意能力难评",
+                "cue": "written exams have limitations",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "笔试在评估能力时有局限。",
+                    "originals": [
+                      "Admittedly, proponents of the view that written exams have limitations raise valid points."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "创意科目要看实际表现，纸笔测试难以评估。",
+                    "originals": [
+                      "In fact, written exams may not be suitable for assessing creative subjects."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "卷面很难看出学生会不会演奏或作画。",
+                    "originals": [
+                      "For instance, a written test may not show how well a student can play music or create art."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "笔试覆盖不了所有技能。",
+                "originals": [
+                  "Thus, it is understandable why some people argue that written exams cannot assess every skill."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "主论证",
+            "summary": [
+              "公平评估",
+              "找到学习薄弱项"
+            ],
+            "before": [
+              {
+                "label": "总观点",
+                "zh": "正规笔试对教育有价值。",
+                "originals": [
+                  "Nevertheless, these arguments are largely outweighed by the fact that written exams are valuable in education."
+                ]
+              }
+            ],
+            "points": [
+              {
+                "title": "公平评估",
+                "cue": "assess students fairly",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "学校能公平评估学生。",
+                    "originals": [
+                      "To begin with, written exams can help schools assess students fairly."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "大家做同样的题，老师用同一套评分标准。",
+                    "originals": [
+                      "This is because teachers can use the same questions and scoring standards for all students."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "高中数学考试，我和同学做同一张卷子，也按同样的标准评分。",
+                    "originals": [
+                      "For example, in high school, my classmates and I took the same math exam and were marked using the same standards."
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "找到学习薄弱项",
+                "cue": "identify learning gaps",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "学生能找到学习漏洞。",
+                    "originals": [
+                      "Moreover, written exams can help students identify learning gaps."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "学生能从考试结果看出自己哪里薄弱，再针对性复习。",
+                    "originals": [
+                      "More specifically, students can use their test results to find their weak areas and improve them."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "英语考试语法得分低，我发现了薄弱项，就针对语法练习。",
+                    "originals": [
+                      "For instance, after receiving a low grammar score in an English test, I recognised my weakness and worked on it."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "笔试既能公平评估，也能帮助学生改进学习。",
+                "originals": [
+                  "Therefore, written exams can support fair assessment and help students improve their learning."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "扣题",
+            "summary": [
+              "有些能力难评，笔试整体仍有效"
+            ],
+            "before": [
+              {
+                "label": "扣题",
+                "zh": "虽然部分科目有局限，正规笔试仍是评估学生学习的有效方法。",
+                "originals": [
+                  "In conclusion, while written exams may have limitations in some subjects, I remain convinced that they are a valid method of assessing students' learning."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          }
+        ]
+      },
       "outline": [
         {
           "label": "立场",
           "lines": [
-            "同意：正规笔试是评估学习的有效方法。"
+            "同意，笔试能有效评估学习"
           ]
         },
         {
           "label": "让步",
           "lines": [
-            "创意能力要看实际表现 → 演奏或作画，卷面看不出来。"
+            "笔试在评估能力时有局限。 → 创意科目要看实际表现，纸笔测试难以评估。 → 卷面很难看出学生会不会演奏或作画。"
           ]
         },
         {
           "label": "主论证",
           "lines": [
-            "同题同标 → 公平评估 → 高中数学同卷。",
-            "成绩暴露薄弱项 → 对症复习 → 英语语法低分。"
+            "学校能公平评估学生。 → 大家做同样的题，老师用同一套评分标准。 → 高中数学考试，我和同学做同一张卷子，也按同样的标准评分。",
+            "学生能找到学习漏洞。 → 学生能从考试结果看出自己哪里薄弱，再针对性复习。 → 英语考试语法得分低，我发现了薄弱项，就针对语法练习。"
           ]
         },
         {
           "label": "扣题",
           "lines": [
-            "部分技能难评，笔试仍然有效。"
+            "有些能力难评，笔试整体仍有效"
           ]
         }
       ],
@@ -687,30 +860,203 @@
         "legal consequences法律后果  monitor 监督  keep matches away from 让火柴远离 victims受害者  receive compensation获得补偿",
         "parental monitoring父母监控"
       ],
+      "mindMap": {
+        "question": "父母应为孩子的行为承担法律责任吗？",
+        "branches": [
+          {
+            "label": "立场",
+            "summary": [
+              "总体同意，父母应承担责任"
+            ],
+            "before": [
+              {
+                "label": "话题",
+                "zh": "父母对孩子行为的法律责任。",
+                "originals": [
+                  "In recent years, there has been growing discussion about parents' legal responsibility for their children's actions."
+                ]
+              },
+              {
+                "label": "立场",
+                "zh": "总体同意父母应为孩子的行为承担法律责任。",
+                "originals": [
+                  "Some people claim that parents should bear legal responsibility for their children's actions.",
+                  "I generally agree with this view for the following reasons."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          },
+          {
+            "label": "让步",
+            "summary": [
+              "孩子应学会为选择负责"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "孩子应学会为选择负责",
+                "cue": "take responsibility for their own actions",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "有人主张孩子应该自己为行为负责。",
+                    "originals": [
+                      "Admittedly, proponents of the view that children should take responsibility for their own actions raise valid points."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "孩子逐渐长大，应学会承担自己选择的后果。",
+                    "originals": [
+                      "In fact, as children grow older, they should learn to face the consequences of their choices."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "青少年违反交通规则后，可能需要交罚款。",
+                    "originals": [
+                      "For instance, a teenager who breaks traffic rules may need to pay a fine."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "由此可理解为什么有人主张由孩子担责。",
+                "originals": [
+                  "Thus, it is understandable why some people argue that children should be held responsible for their actions."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "主论证",
+            "summary": [
+              "加强家长监督",
+              "帮助受害者获赔"
+            ],
+            "before": [
+              {
+                "label": "总观点",
+                "zh": "家长担责能让孩子和其他人都受益。",
+                "originals": [
+                  "Nevertheless, these arguments are largely outweighed by the fact that parental responsibility can benefit both children and others."
+                ]
+              }
+            ],
+            "points": [
+              {
+                "title": "加强家长监督",
+                "cue": "monitor their children more closely",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "法律责任能促使父母更仔细地监督孩子。",
+                    "originals": [
+                      "To begin with, legal responsibility can encourage parents to monitor their children more closely."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "孩子若造成伤害，父母可能要承担法律后果。",
+                    "originals": [
+                      "This is because parents may face legal consequences if their children cause harm."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "知道可能担责的父母会把火柴放到幼童够不到的地方，防止起火。",
+                    "originals": [
+                      "For example, parents who know they may be held responsible may keep matches away from a young child to prevent a fire."
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "帮助受害者获赔",
+                "cue": "help victims receive compensation",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "让父母担责能帮助受害者获得赔偿。",
+                    "originals": [
+                      "Moreover, parents' legal responsibility can help victims receive compensation."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "孩子可能赔不起自己造成的损失。",
+                    "originals": [
+                      "More specifically, children may be unable to pay for the damage they cause."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "孩子弄坏同学的笔记本电脑，父母可以支付维修费。",
+                    "originals": [
+                      "For instance, if a child damages a classmate's laptop, their parents can pay for the repair."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "父母担责既能加强监督，也能补偿受害者。",
+                "originals": [
+                  "Therefore, parental responsibility can encourage parental monitoring and help victims receive compensation."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "扣题",
+            "summary": [
+              "孩子学负责，父母仍应担责"
+            ],
+            "before": [
+              {
+                "label": "扣题",
+                "zh": "孩子应逐步学会负责，父母仍应为孩子的行为承担法律责任。",
+                "originals": [
+                  "In conclusion, while children should gradually learn personal responsibility, I remain convinced that parents should bear legal responsibility for their children's actions."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          }
+        ]
+      },
       "outline": [
         {
           "label": "立场",
           "lines": [
-            "总体同意：父母应该为孩子的行为承担法律责任。"
+            "总体同意，父母应承担责任"
           ]
         },
         {
           "label": "让步",
           "lines": [
-            "孩子长大要学会为选择负责 → 青少年违反交通规则可能要交罚款。"
+            "有人主张孩子应该自己为行为负责。 → 孩子逐渐长大，应学会承担自己选择的后果。 → 青少年违反交通规则后，可能需要交罚款。"
           ]
         },
         {
           "label": "主论证",
           "lines": [
-            "可能担责 → 父母多监督 → 把火柴收好。",
-            "孩子赔不起 → 父母补偿受害者 → 付同学的电脑维修费。"
+            "法律责任能促使父母更仔细地监督孩子。 → 孩子若造成伤害，父母可能要承担法律后果。 → 知道可能担责的父母会把火柴放到幼童够不到的地方，防止起火。",
+            "让父母担责能帮助受害者获得赔偿。 → 孩子可能赔不起自己造成的损失。 → 孩子弄坏同学的笔记本电脑，父母可以支付维修费。"
           ]
         },
         {
           "label": "扣题",
           "lines": [
-            "孩子逐步学会负责，家长担责仍有价值。"
+            "孩子学负责，父母仍应担责"
           ]
         }
       ],
@@ -1042,30 +1388,203 @@
         "Prioritized 优先  travel 出行  rely on 依赖  route 路线  exiting roads  现有道路  daily commute time 日常通行时间  reduced by half 减少一半",
         "Take a subway 乘坐地铁  affordable buses and trains 价格亲民的公交与火车  reach 到达"
       ],
+      "mindMap": {
+        "question": "城市扩张时，应优先发展公共交通吗？",
+        "branches": [
+          {
+            "label": "立场",
+            "summary": [
+              "同意，公共交通应优先"
+            ],
+            "before": [
+              {
+                "label": "话题",
+                "zh": "政府如何应对城市扩张。",
+                "originals": [
+                  "In recent years, there has been growing discussion about how governments should respond to urban expansion."
+                ]
+              },
+              {
+                "label": "立场",
+                "zh": "同意发展公共交通应比为车主增建道路更优先。",
+                "originals": [
+                  "Some people claim that building better public transport networks should be prioritized over constructing more roads for car owners.",
+                  "I generally agree with this view for the following reasons."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          },
+          {
+            "label": "让步",
+            "summary": [
+              "新路让开车的人出行更方便"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "新路让开车的人出行更方便",
+                "cue": "building more roads should be prioritized",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "支持优先建路的观点有一定道理。",
+                    "originals": [
+                      "Admittedly, proponents of the view that building more roads should be prioritized raise valid points."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "新路可以让依赖汽车的人更容易出行。",
+                    "originals": [
+                      "In fact, new roads can make travel easier for people who rely on cars."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "原有道路拥堵时，司机可以改走一条新路线。",
+                    "originals": [
+                      "For instance, a new road can give drivers another route when existing roads are crowded."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "新增路线的好处解释了为什么有人主张优先建路。",
+                "originals": [
+                  "Thus, it is understandable why some people argue that road construction should be prioritized."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "主论证",
+            "summary": [
+              "提高出行效率",
+              "方便无车人群"
+            ],
+            "before": [
+              {
+                "label": "总观点",
+                "zh": "改善公共交通对扩张中的城市更有利。",
+                "originals": [
+                  "Nevertheless, these arguments are largely outweighed by the fact that better public transport benefits a growing city."
+                ]
+              }
+            ],
+            "points": [
+              {
+                "title": "提高出行效率",
+                "cue": "travel more efficiently",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "更好的公交网络能提高出行效率。",
+                    "originals": [
+                      "To begin with, developing better public transport networks can help people travel more efficiently."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "坐地铁能避开地面堵车，减少在路上的时间。",
+                    "originals": [
+                      "This is because people can take the subway to avoid traffic jams and spend less time travelling."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "我在上海改乘一条新地铁线后，每天通勤时间减半。",
+                    "originals": [
+                      "For example, after I started taking a new subway line in Shanghai, my daily commute time was reduced by half."
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "方便无车人群",
+                "cue": "people without cars",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "公共交通让无车的人也能方便出行。",
+                    "originals": [
+                      "Moreover, constructing better public transport networks can make travel more convenient for people without cars."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "人们可以搭乘价格可负担的公交和火车去学校或单位。",
+                    "originals": [
+                      "More specifically, people without cars can use affordable buses and trains to reach schools and workplaces."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "高中时，我搭公共交通上学。",
+                    "originals": [
+                      "For instance, when I was in high school, I used public transport to travel to school."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "公共交通既节省出行时间，也能服务无车的人。",
+                "originals": [
+                  "Therefore, better public transport can improve travel efficiency and serve people without cars."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "扣题",
+            "summary": [
+              "修路有好处，公共交通仍优先"
+            ],
+            "before": [
+              {
+                "label": "扣题",
+                "zh": "建路有一定好处，城市仍应优先改善公共交通网络。",
+                "originals": [
+                  "In conclusion, while building more roads may have some benefits, I remain convinced that developing better public transport networks should be prioritized over building more roads for car owners."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          }
+        ]
+      },
       "outline": [
         {
           "label": "立场",
           "lines": [
-            "同意：城市扩张时优先发展公共交通。"
+            "同意，公共交通应优先"
           ]
         },
         {
           "label": "让步",
           "lines": [
-            "修路能给开车的人多一条路线 → 遇到拥堵可以绕行。"
+            "支持优先建路的观点有一定道理。 → 新路可以让依赖汽车的人更容易出行。 → 原有道路拥堵时，司机可以改走一条新路线。"
           ]
         },
         {
           "label": "主论证",
           "lines": [
-            "地铁避开地面拥堵 → 更快 → 上海新线让通勤减半。",
-            "平价公交和火车 → 无车也能到学校和单位 → 高中搭公共交通上学。"
+            "更好的公交网络能提高出行效率。 → 坐地铁能避开地面堵车，减少在路上的时间。 → 我在上海改乘一条新地铁线后，每天通勤时间减半。",
+            "公共交通让无车的人也能方便出行。 → 人们可以搭乘价格可负担的公交和火车去学校或单位。 → 高中时，我搭公共交通上学。"
           ]
         },
         {
           "label": "扣题",
           "lines": [
-            "新路有用，改善公交更值得优先。"
+            "修路有好处，公共交通仍优先"
           ]
         }
       ],
@@ -1293,29 +1812,168 @@
         "attitude towards sth 对某事物的态度   TV advertisements 电视广告  present A as B 把 A 表现为 B",
         "appear/look attractive to (make + 事物 + appear + 形容词 + to + 人)对……来说显得有吸引力"
       ],
+      "mindMap": {
+        "question": "大众传媒会影响年轻人的观念吗？",
+        "branches": [
+          {
+            "label": "立场",
+            "summary": [
+              "同意，传媒影响年轻人的观念"
+            ],
+            "before": [
+              {
+                "label": "话题",
+                "zh": "大众传媒对年轻人的影响。",
+                "originals": [
+                  "In recent years, there has been growing discussion about the influence of mass media."
+                ]
+              },
+              {
+                "label": "立场",
+                "zh": "同意大众传媒在塑造年轻人观念方面很重要。",
+                "originals": [
+                  "Some people claim that mass media can play a vital role in shaping the opinions of teenagers and young people.",
+                  "I generally agree with this view for the following reasons."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          },
+          {
+            "label": "论点一",
+            "summary": [
+              "环保观念"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "环保观念",
+                "cue": "views on environmental issues",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "大众传媒能影响年轻人怎么看待环境问题。",
+                    "originals": [
+                      "To begin with, mass media can influence young people's views on environmental issues."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "电视节目会展示日常习惯对环境的影响。",
+                    "originals": [
+                      "This is because TV programmes can show how people's daily habits affect the environment."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "节目展示海洋塑料伤害动物，年轻人可能意识到自己的日常选择也会影响海洋生物。",
+                    "originals": [
+                      "For example, a programme may show how plastic waste in the ocean harms marine animals.",
+                      "This means that young people may realise that their everyday choices can affect marine life."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "媒体能改变年轻人对日常环保的看法。",
+                "originals": [
+                  "Thus, mass media can influence how young people think about protecting the environment in their daily lives."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "论点二",
+            "summary": [
+              "消费与生活方式"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "消费与生活方式",
+                "cue": "views on lifestyle choices",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "大众传媒会影响年轻人看待生活方式的角度。",
+                    "originals": [
+                      "Moreover, mass media can shape young people's views on lifestyle choices."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "电视广告可以把食品和饮料拍得更有吸引力。",
+                    "originals": [
+                      "More specifically, TV advertisements can make food and drinks look attractive to young people."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "含糖饮料广告把饮料拍得好玩好喝，年轻观众可能只注意它有多诱人，忽略含糖量。",
+                    "originals": [
+                      "For instance, an advertisement may present a sugary drink as fun and enjoyable.",
+                      "This means that young viewers may focus on how enjoyable the drink looks instead of thinking about its sugar content."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "大众传媒会影响年轻人怎么看待日常选择，比如喝什么。",
+                "originals": [
+                  "Therefore, mass media can influence how young people think about their everyday choices, including what they drink."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "扣题",
+            "summary": [
+              "媒体塑造年轻人的日常观念"
+            ],
+            "before": [
+              {
+                "label": "扣题",
+                "zh": "重申大众传媒在塑造年轻人观念方面很重要。",
+                "originals": [
+                  "In conclusion, I remain convinced that mass media can play an important role in shaping young people's opinions."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          }
+        ]
+      },
       "outline": [
         {
           "label": "立场",
           "lines": [
-            "同意：大众传媒能影响年轻人的观念。"
+            "同意，传媒影响年轻人的观念"
           ]
         },
         {
           "label": "论点一",
           "lines": [
-            "环保观念 → 电视展示行为后果 → 海洋塑料伤害动物，年轻人重新看待日常选择。"
+            "大众传媒能影响年轻人怎么看待环境问题。 → 电视节目会展示日常习惯对环境的影响。 → 节目展示海洋塑料伤害动物，年轻人可能意识到自己的日常选择也会影响海洋生物。"
           ]
         },
         {
           "label": "论点二",
           "lines": [
-            "消费观念 → 广告把饮料拍得好玩好喝 → 年轻人容易忽略含糖量。"
+            "大众传媒会影响年轻人看待生活方式的角度。 → 电视广告可以把食品和饮料拍得更有吸引力。 → 含糖饮料广告把饮料拍得好玩好喝，年轻观众可能只注意它有多诱人，忽略含糖量。"
           ]
         },
         {
           "label": "扣题",
           "lines": [
-            "从环保到日常消费，媒体影响年轻人怎么看待自己的选择。"
+            "媒体塑造年轻人的日常观念"
           ]
         }
       ],
@@ -1588,30 +2246,203 @@
         "build on knowledge developed by others：以前人积累的知识为基础",
         "identify mistakes and review weak areas：发现错误并复习薄弱之处"
       ],
+      "mindMap": {
+        "question": "经验比学校学习和书本更有效吗？",
+        "branches": [
+          {
+            "label": "立场",
+            "summary": [
+              "不同意，学校和书本总体更有效"
+            ],
+            "before": [
+              {
+                "label": "话题",
+                "zh": "不同学习方式的效果。",
+                "originals": [
+                  "In recent years, there has been growing discussion about different ways of learning."
+                ]
+              },
+              {
+                "label": "立场",
+                "zh": "不同意经验比学校学习和书本更有效。",
+                "originals": [
+                  "Some people claim that experience is more effective than formal school learning and books.",
+                  "I generally disagree with this view for the following reasons."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          },
+          {
+            "label": "让步",
+            "summary": [
+              "经验能练出实用技能"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "经验能练出实用技能",
+                "cue": "experience is more effective",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "认为经验更有效的说法有一定道理。",
+                    "originals": [
+                      "Admittedly, proponents of the view that experience is more effective raise valid points."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "经验让人在真实情境里动手，培养实用技能。",
+                    "originals": [
+                      "In fact, experience can help people develop practical skills in real situations."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "在建筑公司工作时，我学会了怎样向客户展示设计。",
+                    "originals": [
+                      "For instance, I have experience working for an architecture company where I learned how to present my designs to clients."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "实用技能的获取解释了为什么有人更看重经验。",
+                "originals": [
+                  "Thus, it is understandable why some people argue that experience is more effective than formal learning."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "主论证",
+            "summary": [
+              "系统积累知识",
+              "靠反馈查漏"
+            ],
+            "before": [
+              {
+                "label": "总观点",
+                "zh": "学校和书本提供有组织的知识，也能让学生获得反馈。",
+                "originals": [
+                  "Nevertheless, these arguments are largely outweighed by the fact that formal school learning and books provide students with structured knowledge and feedback."
+                ]
+              }
+            ],
+            "points": [
+              {
+                "title": "系统积累知识",
+                "cue": "build knowledge systematically",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "正规学习帮助学生有系统地积累知识。",
+                    "originals": [
+                      "To begin with, formal learning helps students build knowledge systematically."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "课程和书能让学生利用已有知识。",
+                    "originals": [
+                      "This is because courses and books allow students to learn from existing knowledge."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "学生能从书上学到数学规则，省去自己重新发现的过程。",
+                    "originals": [
+                      "For example, students can learn maths rules from books instead of discovering them by themselves."
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "靠反馈查漏",
+                "cue": "provides students with feedback",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "正规学习提供反馈，帮助学生改进。",
+                    "originals": [
+                      "Moreover, formal learning provides students with feedback to help them improve."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "考试结果能指出知识漏洞。",
+                    "originals": [
+                      "More specifically, examinations help students identify gaps in their knowledge."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "高中数学考试后，我复盘错题，加深了对相关内容的理解。",
+                    "originals": [
+                      "For instance, after a mathematics exam in high school, I reviewed my mistakes and enhanced my understanding of those topics."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "正规学习能系统打基础，也让学生借助反馈进步。",
+                "originals": [
+                  "Therefore, formal learning helps students build knowledge and improve through feedback."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "扣题",
+            "summary": [
+              "经验有价值，学校和书本总体更有效"
+            ],
+            "before": [
+              {
+                "label": "扣题",
+                "zh": "经验有它的价值，学校学习和书本总体更有效。",
+                "originals": [
+                  "In conclusion, while experience may have some merits, I remain convinced that formal school learning and books are generally more effective."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          }
+        ]
+      },
       "outline": [
         {
           "label": "立场",
           "lines": [
-            "总体认为，学校学习和书本比单靠经验更有效。"
+            "不同意，学校和书本总体更有效"
           ]
         },
         {
           "label": "让步",
           "lines": [
-            "实际工作练技能 → 在建筑公司学会向客户展示设计。"
+            "认为经验更有效的说法有一定道理。 → 经验让人在真实情境里动手，培养实用技能。 → 在建筑公司工作时，我学会了怎样向客户展示设计。"
           ]
         },
         {
           "label": "主论证",
           "lines": [
-            "有组织的知识 → 系统学习 → 从书里学数学规则。",
-            "考试给反馈 → 找出知识漏洞 → 复盘高中数学错题。"
+            "正规学习帮助学生有系统地积累知识。 → 课程和书能让学生利用已有知识。 → 学生能从书上学到数学规则，省去自己重新发现的过程。",
+            "正规学习提供反馈，帮助学生改进。 → 考试结果能指出知识漏洞。 → 高中数学考试后，我复盘错题，加深了对相关内容的理解。"
           ]
         },
         {
           "label": "扣题",
           "lines": [
-            "经验有价值，学校和书本在系统学习与反馈上更有帮助。"
+            "经验有价值，学校和书本总体更有效"
           ]
         }
       ],
@@ -1923,30 +2754,203 @@
         "short periods of time 碎片化时间   familiar material熟悉的资料  part-time 兼职   recorded lessons 录制课程",
         "on the subway home 回家地铁路上  proper time management 合理时间管理   around assignments and exams围绕作业和考试"
       ],
+      "mindMap": {
+        "question": "工作和学习真的无法兼顾吗？",
+        "branches": [
+          {
+            "label": "立场",
+            "summary": [
+              "不同意，工作和学习可以兼顾"
+            ],
+            "before": [
+              {
+                "label": "话题",
+                "zh": "怎样兼顾学习与工作。",
+                "originals": [
+                  "In recent years, there has been growing discussion about balancing study and work."
+                ]
+              },
+              {
+                "label": "立场",
+                "zh": "不同意学生无法同时工作和学习。",
+                "originals": [
+                  "Some people claim that it is impossible to combine a student's learning with employment.",
+                  "I generally disagree with this view for the following reasons."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          },
+          {
+            "label": "让步",
+            "summary": [
+              "工时太长会影响学习"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "工时太长会影响学习",
+                "cue": "work and study at the same time",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "有些人认为学生无法同时工作和学习，这种担忧有道理。",
+                    "originals": [
+                      "Admittedly, proponents of the view that students cannot work and study at the same time raise valid points."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "工时过长会占用学习时间，消耗精力。",
+                    "originals": [
+                      "In fact, working long hours may leave students with less time and energy to study."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "工作到深夜的学生可能累得无法集中注意力学习。",
+                    "originals": [
+                      "For instance, a student who works until late at night may be too tired to concentrate on studying."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "长工时使兼顾学习和工作更困难。",
+                "originals": [
+                  "Thus, it is understandable why some people argue that balancing study and work can be difficult."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "主论证",
+            "summary": [
+              "利用碎片时间",
+              "围绕学习安排工作"
+            ],
+            "before": [
+              {
+                "label": "总观点",
+                "zh": "把工时控制在合理范围内，学生依然可以有效学习。",
+                "originals": [
+                  "Nevertheless, these arguments are largely outweighed by the fact that students can still study effectively while working reasonable hours."
+                ]
+              }
+            ],
+            "points": [
+              {
+                "title": "利用碎片时间",
+                "cue": "use short periods of time",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "用短时间复习已经熟悉的内容。",
+                    "originals": [
+                      "To begin with, students can use short periods of time to review familiar material."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "简单的学习任务有时在嘈杂环境也能做。",
+                    "originals": [
+                      "This is because simple study tasks do not always require a quiet place."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "兼职时，我就在回家地铁上背词、听录课。",
+                    "originals": [
+                      "For example, when I worked part-time, I reviewed vocabulary and listened to recorded lessons on the subway home."
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "围绕学习安排工作",
+                "cue": "balance work and study",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "管理好时间，工作和学习就能安排得开。",
+                    "originals": [
+                      "Moreover, proper time management can help students balance work and study."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "根据作业和考试时间来排班，给学习留出时间。",
+                    "originals": [
+                      "More specifically, they can schedule work around assignments and exams."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "读大学时，我周六上班，工作日晚上去图书馆写作业。",
+                    "originals": [
+                      "For instance, when I was at university, I worked on Saturdays and did my assignments in the library on weekday evenings."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "充分利用时间可以让学习和工作并行。",
+                "originals": [
+                  "Therefore, it is clear that students can combine work and study by making good use of their time."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "扣题",
+            "summary": [
+              "合理安排时间，就能兼顾"
+            ],
+            "before": [
+              {
+                "label": "扣题",
+                "zh": "兼顾有难度，合理管理时间仍然能做到。",
+                "originals": [
+                  "In conclusion, while balancing study and work may be difficult, I remain convinced that this balance is possible through proper time management."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          }
+        ]
+      },
       "outline": [
         {
           "label": "立场",
           "lines": [
-            "工作和学习可以兼顾，工时需要合理。"
+            "不同意，工作和学习可以兼顾"
           ]
         },
         {
           "label": "让步",
           "lines": [
-            "长工时挤压时间和精力 → 工作到深夜后难集中。"
+            "有些人认为学生无法同时工作和学习，这种担忧有道理。 → 工时过长会占用学习时间，消耗精力。 → 工作到深夜的学生可能累得无法集中注意力学习。"
           ]
         },
         {
           "label": "主论证",
           "lines": [
-            "碎片时间复习熟悉内容 → 地铁上背词、听录课。",
-            "围绕作业和考试排班 → 周六工作，工作日晚上去图书馆。"
+            "用短时间复习已经熟悉的内容。 → 简单的学习任务有时在嘈杂环境也能做。 → 兼职时，我就在回家地铁上背词、听录课。",
+            "管理好时间，工作和学习就能安排得开。 → 根据作业和考试时间来排班，给学习留出时间。 → 读大学时，我周六上班，工作日晚上去图书馆写作业。"
           ]
         },
         {
           "label": "扣题",
           "lines": [
-            "合理安排时间，边工作边学习可行。"
+            "合理安排时间，就能兼顾"
           ]
         }
       ],
@@ -2294,30 +3298,203 @@
         "local humour, values and customs 当地的幽默风格、价值观与习俗  make communication more natural让沟通更自然",
         "checking a translation app during a conversation 对话过程中查看翻译应用  ultimately最终"
       ],
+      "mindMap": {
+        "question": "AI 翻译让学外语变得没必要了吗？",
+        "branches": [
+          {
+            "label": "立场",
+            "summary": [
+              "不同意，学外语仍有必要"
+            ],
+            "before": [
+              {
+                "label": "话题",
+                "zh": "学习外语是否仍有必要。",
+                "originals": [
+                  "In recent years, there has been growing discussion about the necessity of learning a foreign language."
+                ]
+              },
+              {
+                "label": "立场",
+                "zh": "不同意人工智能的出现让学习外语变得没必要。",
+                "originals": [
+                  "Some people claim that artificial intelligence makes foreign language learning unnecessary.",
+                  "I generally disagree with this view for the following reasons."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          },
+          {
+            "label": "让步",
+            "summary": [
+              "AI 翻译降低获取信息的门槛"
+            ],
+            "before": [],
+            "points": [
+              {
+                "title": "AI 翻译降低获取信息的门槛",
+                "cue": "foreign-language learning is unnecessary",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "有人觉得 AI 翻译普及后，已经没必要学外语。",
+                    "originals": [
+                      "Admittedly, proponents of the view that foreign-language learning is unnecessary raise valid points."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "先进的 AI 工具能让人更容易获取信息。",
+                    "originals": [
+                      "In fact, advanced AI tools can make it easier to access information."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "英语不太好的人借助 AI 翻译，也可以更轻松地读英文新闻。",
+                    "originals": [
+                      "For instance, people who are not good at English can read English news more easily with the help of AI translation tools."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "获取信息变容易，解释了为什么有人觉得可以省下学外语的时间。",
+                "originals": [
+                  "Thus, it is understandable why some people argue that people don't have to spend time learning foreign languages."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "主论证",
+            "summary": [
+              "理解文化",
+              "自然交流"
+            ],
+            "before": [
+              {
+                "label": "总观点",
+                "zh": "学外语带来的部分好处，AI 翻译很难完全替代。",
+                "originals": [
+                  "Nevertheless, these arguments are largely outweighed by the fact that learning a foreign language offers benefits that AI translation cannot fully replace."
+                ]
+              }
+            ],
+            "points": [
+              {
+                "title": "理解文化",
+                "cue": "understand other cultures better",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "学外语可以更深入地理解其他文化。",
+                    "originals": [
+                      "To begin with, learning a foreign language can help people understand other cultures better."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "可以通过语言了解当地幽默、价值观和习俗。",
+                    "originals": [
+                      "This is because they can learn about local humour, values and customs through the language."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "读得懂英文小说，就能体会用翻译很难传达的笑话。",
+                    "originals": [
+                      "For example, a reader who understands English may enjoy jokes in an English novel, which are difficult to translate."
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "自然交流",
+                "cue": "make communication more natural",
+                "rows": [
+                  {
+                    "label": "观点",
+                    "zh": "会外语能让交流更自然。",
+                    "originals": [
+                      "Moreover, learning a foreign language can make communication more natural."
+                    ]
+                  },
+                  {
+                    "label": "原因",
+                    "zh": "聊天时可以直接回应，省去停下来查翻译的过程。",
+                    "originals": [
+                      "More specifically, people can respond directly without checking a translation app during a conversation."
+                    ]
+                  },
+                  {
+                    "label": "例子",
+                    "zh": "在美国旅行时，会英语的人能直接和当地人聊天，更容易交到朋友。",
+                    "originals": [
+                      "For instance, a traveller who speaks English in the US can talk directly with local people, making it easier to make friends with them."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "after": [
+              {
+                "label": "小结",
+                "zh": "为了理解文化、自然交流，学外语仍有必要。",
+                "originals": [
+                  "Therefore, it is clear that foreign-language learning remains necessary for cultural understanding and natural communication."
+                ]
+              }
+            ]
+          },
+          {
+            "label": "扣题",
+            "summary": [
+              "AI 翻译有帮助，学外语仍有必要"
+            ],
+            "before": [
+              {
+                "label": "扣题",
+                "zh": "AI 翻译有用，学习外语最终仍有必要。",
+                "originals": [
+                  "In conclusion, while AI translation may have some merits, I remain convinced that learning a foreign language is ultimately still necessary."
+                ]
+              }
+            ],
+            "points": [],
+            "after": []
+          }
+        ]
+      },
       "outline": [
         {
           "label": "立场",
           "lines": [
-            "即使 AI 翻译普及，学习外语仍有必要。"
+            "不同意，学外语仍有必要"
           ]
         },
         {
           "label": "让步",
           "lines": [
-            "AI 降低语言门槛 → 英语不太好也能读英文新闻。"
+            "有人觉得 AI 翻译普及后，已经没必要学外语。 → 先进的 AI 工具能让人更容易获取信息。 → 英语不太好的人借助 AI 翻译，也可以更轻松地读英文新闻。"
           ]
         },
         {
           "label": "主论证",
           "lines": [
-            "懂语言里的幽默和习俗 → 看懂英文小说里难翻译的笑话。",
-            "不用停下查翻译 → 聊天更自然 → 在美国旅行时直接和当地人聊天交朋友。"
+            "学外语可以更深入地理解其他文化。 → 可以通过语言了解当地幽默、价值观和习俗。 → 读得懂英文小说，就能体会用翻译很难传达的笑话。",
+            "会外语能让交流更自然。 → 聊天时可以直接回应，省去停下来查翻译的过程。 → 在美国旅行时，会英语的人能直接和当地人聊天，更容易交到朋友。"
           ]
         },
         {
           "label": "扣题",
           "lines": [
-            "AI 翻译有用，文化理解和自然交流仍值得学外语。"
+            "AI 翻译有帮助，学外语仍有必要"
           ]
         }
       ],

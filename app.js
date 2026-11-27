@@ -147,32 +147,62 @@ function makeMindMap(essay) {
   const card = el('section', 'panel mind-map');
   card.id = 'essay-map';
   card.setAttribute('aria-labelledby', 'essay-map-title');
+  const toolbar = el('div', 'map-toolbar');
   const heading = el('h2', '', '思维导图');
   heading.id = 'essay-map-title';
+  const hint = el('p', 'hint', '先看整篇路线，再点开一段看论证细节。');
   const diagram = el('div', 'map-diagram');
-  const root = el('p', 'map-root', `#${essay.id} ${essay.title}`);
+  const root = el('div', 'map-root');
+  root.append(el('p', 'map-topic', `#${essay.id} ${essay.title}`),
+    el('p', 'map-question', essay.mindMap.question));
   const branches = el('ol', 'map-branches');
   const details = el('div', 'map-details');
   const nodes = [];
+  const overviewCues = [];
   let activeBranch = -1;
+  let masked = false;
 
   function selectBranch(index) {
-    activeBranch = activeBranch === index ? -1 : index;
-    for (const [position, { toggle, panel }] of nodes.entries()) {
+    activeBranch = masked || activeBranch === index ? -1 : index;
+    for (const [position, { toggle, indicator, panel, setOriginals }] of nodes.entries()) {
       const open = position === activeBranch;
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.lastElementChild.textContent = open ? '−' : '+';
+      indicator.textContent = open ? '−' : '+';
       panel.hidden = !open;
+      if (!open) setOriginals(false);
     }
   }
 
-  for (const [index, step] of essay.outline.entries()) {
+  const mask = button('遮住线索', 'mini map-mask', () => {
+    masked = !masked;
+    card.dataset.masked = String(masked);
+    mask.textContent = masked ? '显示线索' : '遮住线索';
+    hint.textContent = masked ? '看题目，按段落顺序回想。' : '先看整篇路线，再点开一段看论证细节。';
+    for (const cue of overviewCues) cue.hidden = masked;
+    for (const { toggle } of nodes) toggle.disabled = masked;
+    selectBranch(-1);
+  });
+  toolbar.append(heading, mask);
+
+  for (const [index, step] of essay.mindMap.branches.entries()) {
     const segment = essay.paragraphs[index];
     const branch = el('li', 'map-branch');
     const toggle = button('', 'map-node', () => selectBranch(index));
+    const nodeHead = el('span', 'map-node-heading');
     const indicator = el('span', 'map-indicator', '+');
     indicator.setAttribute('aria-hidden', 'true');
-    toggle.append(el('span', '', step.label), indicator);
+    nodeHead.append(el('span', 'map-node-label', step.label), indicator);
+    toggle.append(nodeHead);
+    const summary = el('span', 'map-summary');
+    for (const [position, text] of step.summary.entries()) {
+      const line = el('span', 'map-summary-line');
+      const cue = el('span', 'map-summary-text', text);
+      if (step.summary.length > 1) line.append(el('span', 'map-summary-number', `${position + 1}.`));
+      line.append(cue);
+      summary.append(line);
+      overviewCues.push(cue);
+    }
+    toggle.append(summary);
     toggle.id = `map-branch-${index + 1}`;
     toggle.setAttribute('aria-expanded', 'false');
     toggle.setAttribute('aria-controls', `map-detail-${index + 1}`);
@@ -184,28 +214,58 @@ function makeMindMap(essay) {
     panel.hidden = true;
     panel.setAttribute('aria-labelledby', toggle.id);
     const panelHeading = el('div', 'map-detail-heading');
-    panelHeading.append(el('h3', '', step.label), button('听本段', 'mini', () => startSegment(essay.id, segment.index)));
-    panel.append(panelHeading);
-    for (const [pointIndex, line] of step.lines.entries()) {
-      const point = el('div', 'map-point');
-      const chain = el('ol', 'map-chain');
-      chain.setAttribute('aria-label', '回想顺序');
-      chain.append(...line.split(' → ').map((phrase) => el('li', '', phrase)));
-      point.append(chain);
-      const sentence = segment.review?.points[pointIndex]?.key;
-      if (sentence) {
-        const english = el('p', 'map-key', sentence);
-        english.lang = 'en';
-        point.append(english);
+    const actions = el('div', 'map-detail-actions');
+    const originals = [];
+    const originalToggle = button('看原句', 'mini map-show-originals', () =>
+      setOriginals(originalToggle.getAttribute('aria-expanded') !== 'true'));
+
+    function setOriginals(show) {
+      originalToggle.setAttribute('aria-expanded', String(show));
+      originalToggle.textContent = show ? '收起原句' : '看原句';
+      for (const line of originals) line.hidden = !show;
+    }
+
+    function makeRows(rows, cue) {
+      const list = el('dl', 'map-rows');
+      for (const [position, row] of rows.entries()) {
+        const item = el('div', 'map-row');
+        const content = el('dd', '', row.zh);
+        if (position === 0 && cue) {
+          const key = el('strong', 'map-key', cue);
+          key.lang = 'en';
+          content.append(key);
+        }
+        for (const sentence of row.originals) {
+          const original = el('p', 'map-original', sentence);
+          original.lang = 'en';
+          original.hidden = true;
+          content.append(original);
+          originals.push(original);
+        }
+        item.append(el('dt', 'map-role-label', row.label), content);
+        list.append(item);
       }
+      return list;
+    }
+
+    actions.append(originalToggle, button('听本段', 'mini map-listen', () => startSegment(essay.id, segment.index)));
+    panelHeading.append(el('h3', '', step.label), actions);
+    panel.append(panelHeading);
+    if (step.before.length) panel.append(makeRows(step.before));
+    for (const [pointIndex, group] of step.points.entries()) {
+      const point = el('section', 'map-point');
+      const title = step.points.length > 1 ? `${pointIndex + 1}. ${group.title}` : group.title;
+      point.append(el('h4', '', title), makeRows(group.rows, group.cue));
       panel.append(point);
     }
+    if (step.after.length) panel.append(makeRows(step.after));
+    setOriginals(false);
     details.append(panel);
-    nodes.push({ toggle, panel });
+    nodes.push({ toggle, indicator, panel, setOriginals });
   }
 
   diagram.append(root, branches);
-  card.append(heading, el('p', 'hint', '点开一段看线索，再点一次收起，按图回想。'), diagram, details);
+  card.append(toolbar, hint, diagram, details);
   return card;
 }
 
@@ -676,7 +736,7 @@ for (const [id, key] of Object.entries(settingInputs)) {
 }
 
 try {
-  const response = await fetch('./essays.json', { cache: 'no-cache' });
+  const response = await fetch('./essays.json?v=map-overview', { cache: 'no-cache' });
   if (!response.ok) throw new Error(`Essay data: ${response.status}`);
   ({ essays } = await response.json());
   for (const essay of essays) {
