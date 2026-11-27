@@ -139,20 +139,70 @@ function makeHeading(title, description) {
   return intro;
 }
 
-function makeOutline(essay) {
-  const details = el('details', 'panel outline');
-  details.open = true;
-  const list = el('dl', 'outline-list');
-  for (const step of essay.outline) {
-    const row = el('div');
-    const content = el('dd');
-    content.append(...step.lines.map((line) => el('span', '', line)));
-    row.append(el('dt', '', step.label), content);
-    list.append(row);
+function makeMindMap(essay) {
+  const card = el('section', 'panel mind-map');
+  card.id = 'essay-map';
+  card.setAttribute('aria-labelledby', 'essay-map-title');
+  const heading = el('h2', '', '思维导图');
+  heading.id = 'essay-map-title';
+  const diagram = el('div', 'map-diagram');
+  const root = el('p', 'map-root', `#${essay.id} ${essay.title}`);
+  const branches = el('ol', 'map-branches');
+  const details = el('div', 'map-details');
+  const nodes = [];
+  let activeBranch = -1;
+
+  function selectBranch(index) {
+    activeBranch = activeBranch === index ? -1 : index;
+    for (const [position, { toggle, panel }] of nodes.entries()) {
+      const open = position === activeBranch;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.lastElementChild.textContent = open ? '−' : '+';
+      panel.hidden = !open;
+    }
   }
-  details.append(el('summary', '', '结构速记'),
-    el('p', 'hint', '先记每段的作用，再把原因和例子串起来。合上速记卡，按顺序回想一遍。'), list);
-  return details;
+
+  for (const [index, step] of essay.outline.entries()) {
+    const segment = essay.paragraphs[index];
+    const branch = el('li', 'map-branch');
+    const toggle = button('', 'map-node', () => selectBranch(index));
+    const indicator = el('span', 'map-indicator', '+');
+    indicator.setAttribute('aria-hidden', 'true');
+    toggle.append(el('span', '', step.label), indicator);
+    toggle.id = `map-branch-${index + 1}`;
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-controls', `map-detail-${index + 1}`);
+    branch.append(toggle);
+    branches.append(branch);
+
+    const panel = el('section', 'map-detail');
+    panel.id = `map-detail-${index + 1}`;
+    panel.hidden = true;
+    panel.setAttribute('aria-labelledby', toggle.id);
+    const panelHeading = el('div', 'map-detail-heading');
+    panelHeading.append(el('h3', '', step.label), button('听本段', 'mini', () => startSegment(essay.id, segment.index)));
+    panel.append(panelHeading);
+    for (const [pointIndex, line] of step.lines.entries()) {
+      const point = el('div', 'map-point');
+      const chain = el('ol', 'map-chain');
+      chain.setAttribute('aria-label', '回想顺序');
+      chain.append(...line.split(' → ').map((phrase) => el('li', '', phrase)));
+      point.append(chain);
+      const sentence = segment.review?.points[pointIndex]?.key;
+      if (sentence) {
+        const english = el('p', 'map-key', sentence);
+        english.lang = 'en';
+        point.append(english);
+      }
+      panel.append(point);
+    }
+    details.append(panel);
+    nodes.push({ toggle, panel });
+  }
+
+  diagram.append(root, branches);
+  card.append(heading, el('p', 'hint', '点开一段看线索，再点一次收起，按图回想。'), diagram, details);
+  return card;
 }
 
 function buildReader(essay) {
@@ -175,10 +225,8 @@ function buildReader(essay) {
   for (const segment of essay.paragraphs) {
     const part = el('section', 'paragraph');
     const head = el('div', 'paragraph-head');
-    head.append(el('h2', '', segment.label), button(`播放${segment.label}`, 'mini', () => {
-      session = { kind: 'segment', id: essay.id, index: segment.index };
-      loadTrack();
-    }));
+    head.append(el('h2', '', segment.label),
+      button(`播放${segment.label}`, 'mini', () => startSegment(essay.id, segment.index)));
     const text = el('p');
     text.lang = 'en';
     text.append(...segment.runs.map((run) => run.bold ? el('strong', '', run.text) : document.createTextNode(run.text)));
@@ -186,7 +234,7 @@ function buildReader(essay) {
     body.append(part);
   }
   view.replaceChildren(link('‹ 返回篇目', 'back-link', '#library'),
-    makeHeading(`#${essay.id} ${essay.title}`, essay.titleEn), actions, prompt, makeOutline(essay), body);
+    makeHeading(`#${essay.id} ${essay.title}`, essay.titleEn), actions, prompt, makeMindMap(essay), body);
   if (essay.notes.length) {
     const notes = el('details', 'panel notes');
     notes.append(el('summary', '', '词汇笔记'), ...essay.notes.map((note) => el('p', '', note)));
@@ -205,7 +253,7 @@ function reviewKeys(items) {
 
 function showRoute() {
   const hash = location.hash;
-  const readId = Number(/^#read\/(\d+)$/.exec(hash)?.[1]);
+  const readId = Number(/^#read\/(\d+)(?:\/map)?$/.exec(hash)?.[1]);
   const activeEssay = byEssay.get(readId);
   const view = activeEssay ? 'reader' : hash === '#review' ? 'review' : 'library';
   document.body.dataset.view = view;
@@ -216,7 +264,10 @@ function showRoute() {
   byId('library-tab').toggleAttribute('aria-current', view !== 'review');
   byId('review-tab').toggleAttribute('aria-current', view === 'review');
   (view === 'review' ? byId('review-tab') : byId('library-tab')).setAttribute('aria-current', 'page');
-  if (activeEssay) buildReader(activeEssay);
+  if (activeEssay) {
+    buildReader(activeEssay);
+    if (hash.endsWith('/map')) requestAnimationFrame(() => byId('essay-map')?.scrollIntoView());
+  }
   if (view === 'review') buildReview();
   if (view === 'library' && essays.length) showSelection();
 }
@@ -295,7 +346,7 @@ function buildReview() {
   saved.id = 'saved-mark';
   saved.setAttribute('role', 'status');
   answer.append(paragraph, actions, saved);
-  controls.append(link('看本篇结构速记', 'back-link', `#read/${essay.id}`));
+  controls.append(link('看本篇思维导图', 'back-link', `#read/${essay.id}/map`));
   card.append(heading, el('h2', 'review-question', segment.review.question), status, reveal, answer);
   view.replaceChildren(controls, card);
   showReviewStage();
@@ -364,6 +415,11 @@ function recordReview(mark) {
 function startFull(ids) {
   if (!ids.length) return;
   session = { kind: 'full', ids, cursor: 0, round: 1, repeats: settings.repeats, loop: settings.loop };
+  loadTrack();
+}
+
+function startSegment(id, index) {
+  session = { kind: 'segment', id, index };
   loadTrack();
 }
 
